@@ -1,410 +1,409 @@
 type,term,geo,timeRange,time,formattedTime,value,isPartial,list,rank,query,formattedValue,link,fetchedAt,id
-interestOverTime,matcha,US,today 3-m,2026-09-11T00:00:00.000Z,"Sep 11, 2026",81,false,,,,,,2026-12-11T12:31:52.721Z,5d1ec918df9f25b6
-interestOverTime,matcha,US,today 3-m,2026-09-12T00:00:00.000Z,"Sep 12, 2026",96,false,,,,,,2026-12-11T12:31:52.721Z,576885e2a8a3c41c
-interestOverTime,matcha,US,today 3-m,2026-09-13T00:00:00.000Z,"Sep 13, 2026",97,false,,,,,,2026-12-11T12:31:52.721Z,7c5fafa3d561c874
-interestOverTime,matcha,US,today 3-m,2026-09-14T00:00:00.000Z,"Sep 14, 2026",81,false,,,,,,2026-12-11T12:31:52.721Z,f6b34f8a210116eb
-interestOverTime,matcha,US,today 3-m,2026-09-15T00:00:00.000Z,"Sep 15, 2026",80,false,,,,,,2026-12-11T12:31:52.721Z,37973434ce4eeeac
-interestOverTime,matcha,US,today 3-m,2026-09-16T00:00:00.000Z,"Sep 16, 2026",81,false,,,,,,2026-12-11T12:31:52.721Z,0c01f22f3cb803d1
-interestOverTime,matcha,US,today 3-m,2026-09-17T00:00:00.000Z,"Sep 17, 2026",94,false,,,,,,2026-12-11T12:31:52.721Z,4ea5f368f43655f2
-interestOverTime,matcha,US,today 3-m,2026-09-18T00:00:00.000Z,"Sep 18, 2026",90,false,,,,,,2026-12-11T12:31:52.721Z,0aa362a88c5df1fe
-interestOverTime,matcha,US,today 3-m,2026-09-19T00:00:00.000Z,"Sep 19, 2026",91,false,,,,,,2026-12-11T12:31:52.721Z,6dd38853d0f39e2b
-interestOverTime,matcha,US,today 3-m,2026-09-20T00:00:00.000Z,"Sep 20, 2026",98,false,,,,,,2026-12-11T12:31:52.721Z,d85af69785a595e4
-interestOverTime,matcha,US,today 3-m,2026-09-21T00:00:00.000Z,"Sep 21, 2026",71,false,,,,,,2026-12-11T12:31:52.721Z,3bcb8261ec58080b
-interestOverTime,matcha,US,today 3-m,2026-09-22T00:00:00.000Z,"Sep 22, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,582219244a0d01a0
-interestOverTime,matcha,US,today 3-m,2026-09-23T00:00:00.000Z,"Sep 23, 2026",79,false,,,,,,2026-12-11T12:31:52.721Z,20630cb66466fcd7
-interestOverTime,matcha,US,today 3-m,2026-09-24T00:00:00.000Z,"Sep 24, 2026",80,false,,,,,,2026-12-11T12:31:52.721Z,cbe27ffb70aabfe2
-interestOverTime,matcha,US,today 3-m,2026-09-25T00:00:00.000Z,"Sep 25, 2026",78,false,,,,,,2026-12-11T12:31:52.721Z,594a510235e3b4ce
-interestOverTime,matcha,US,today 3-m,2026-09-26T00:00:00.000Z,"Sep 26, 2026",92,false,,,,,,2026-12-11T12:31:52.721Z,58303da655106192
-interestOverTime,matcha,US,today 3-m,2026-09-27T00:00:00.000Z,"Sep 27, 2026",91,false,,,,,,2026-12-11T12:31:52.721Z,24be899d4fc3dbae
-interestOverTime,matcha,US,today 3-m,2026-09-28T00:00:00.000Z,"Sep 28, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,ebe9e3a1a5a29278
-interestOverTime,matcha,US,today 3-m,2026-09-29T00:00:00.000Z,"Sep 29, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,c936216ae6d111b9
-interestOverTime,matcha,US,today 3-m,2026-09-30T00:00:00.000Z,"Sep 30, 2026",73,false,,,,,,2026-12-11T12:31:52.721Z,100ca5c98c1b0be8
-interestOverTime,matcha,US,today 3-m,2026-10-01T00:00:00.000Z,"Oct 1, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,de5dae00de583a3f
-interestOverTime,matcha,US,today 3-m,2026-10-02T00:00:00.000Z,"Oct 2, 2026",78,false,,,,,,2026-12-11T12:31:52.721Z,938efae3d9c2a986
-interestOverTime,matcha,US,today 3-m,2026-10-03T00:00:00.000Z,"Oct 3, 2026",94,false,,,,,,2026-12-11T12:31:52.721Z,328d20919b53595e
-interestOverTime,matcha,US,today 3-m,2026-10-04T00:00:00.000Z,"Oct 4, 2026",95,false,,,,,,2026-12-11T12:31:52.721Z,cde47bc2496b1de8
-interestOverTime,matcha,US,today 3-m,2026-10-05T00:00:00.000Z,"Oct 5, 2026",77,false,,,,,,2026-12-11T12:31:52.721Z,e554ac51f90a4559
-interestOverTime,matcha,US,today 3-m,2026-10-06T00:00:00.000Z,"Oct 6, 2026",76,false,,,,,,2026-12-11T12:31:52.721Z,f28e17466cd89a75
-interestOverTime,matcha,US,today 3-m,2026-10-07T00:00:00.000Z,"Oct 7, 2026",76,false,,,,,,2026-12-11T12:31:52.721Z,a71532ef52b327e2
-interestOverTime,matcha,US,today 3-m,2026-10-08T00:00:00.000Z,"Oct 8, 2026",72,false,,,,,,2026-12-11T12:31:52.721Z,29168cb2f55cf326
-interestOverTime,matcha,US,today 3-m,2026-10-09T00:00:00.000Z,"Oct 9, 2026",79,false,,,,,,2026-12-11T12:31:52.721Z,186d8e6a8b598e60
-interestOverTime,matcha,US,today 3-m,2026-10-10T00:00:00.000Z,"Oct 10, 2026",95,false,,,,,,2026-12-11T12:31:52.721Z,3ebff62b00cb1c05
-interestOverTime,matcha,US,today 3-m,2026-10-11T00:00:00.000Z,"Oct 11, 2026",96,false,,,,,,2026-12-11T12:31:52.721Z,b69db4659bc014a7
-interestOverTime,matcha,US,today 3-m,2026-10-12T00:00:00.000Z,"Oct 12, 2026",92,false,,,,,,2026-12-11T12:31:52.721Z,a35e0ae73bb0e384
-interestOverTime,matcha,US,today 3-m,2026-10-13T00:00:00.000Z,"Oct 13, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,67ea4c3659062682
-interestOverTime,matcha,US,today 3-m,2026-10-14T00:00:00.000Z,"Oct 14, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,7a9ef7805456ce50
-interestOverTime,matcha,US,today 3-m,2026-10-15T00:00:00.000Z,"Oct 15, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,c1cf482098c1db14
-interestOverTime,matcha,US,today 3-m,2026-10-16T00:00:00.000Z,"Oct 16, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,08d8d726943c3a91
-interestOverTime,matcha,US,today 3-m,2026-10-17T00:00:00.000Z,"Oct 17, 2026",89,false,,,,,,2026-12-11T12:31:52.721Z,5018702d33db6837
-interestOverTime,matcha,US,today 3-m,2026-10-18T00:00:00.000Z,"Oct 18, 2026",100,false,,,,,,2026-12-11T12:31:52.721Z,d5de7e9b5923d6d9
-interestOverTime,matcha,US,today 3-m,2026-10-19T00:00:00.000Z,"Oct 19, 2026",70,false,,,,,,2026-12-11T12:31:52.721Z,5d56548892625a35
-interestOverTime,matcha,US,today 3-m,2026-10-20T00:00:00.000Z,"Oct 20, 2026",70,false,,,,,,2026-12-11T12:31:52.721Z,ebb7c6b67e758223
-interestOverTime,matcha,US,today 3-m,2026-10-21T00:00:00.000Z,"Oct 21, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,2f91a3c871d7ff28
-interestOverTime,matcha,US,today 3-m,2026-10-22T00:00:00.000Z,"Oct 22, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,a86addef9e2972bb
-interestOverTime,matcha,US,today 3-m,2026-10-23T00:00:00.000Z,"Oct 23, 2026",81,false,,,,,,2026-12-11T12:31:52.721Z,b53f0413860f42d9
-interestOverTime,matcha,US,today 3-m,2026-10-24T00:00:00.000Z,"Oct 24, 2026",88,false,,,,,,2026-12-11T12:31:52.721Z,9f1b82c152e57c37
-interestOverTime,matcha,US,today 3-m,2026-10-25T00:00:00.000Z,"Oct 25, 2026",88,false,,,,,,2026-12-11T12:31:52.721Z,27ac9c80bca3479e
-interestOverTime,matcha,US,today 3-m,2026-10-26T00:00:00.000Z,"Oct 26, 2026",68,false,,,,,,2026-12-11T12:31:52.721Z,440db8c71cb2d1ab
-interestOverTime,matcha,US,today 3-m,2026-10-27T00:00:00.000Z,"Oct 27, 2026",67,false,,,,,,2026-12-11T12:31:52.721Z,163a95730e45803d
-interestOverTime,matcha,US,today 3-m,2026-10-28T00:00:00.000Z,"Oct 28, 2026",65,false,,,,,,2026-12-11T12:31:52.721Z,59b6482293cbc058
-interestOverTime,matcha,US,today 3-m,2026-10-29T00:00:00.000Z,"Oct 29, 2026",64,false,,,,,,2026-12-11T12:31:52.721Z,bec957da5d9f433e
-interestOverTime,matcha,US,today 3-m,2026-10-30T00:00:00.000Z,"Oct 30, 2026",65,false,,,,,,2026-12-11T12:31:52.721Z,e489d90efdde419c
-interestOverTime,matcha,US,today 3-m,2026-10-31T00:00:00.000Z,"Oct 31, 2026",77,false,,,,,,2026-12-11T12:31:52.721Z,60358991d83a517d
-interestOverTime,matcha,US,today 3-m,2026-11-01T00:00:00.000Z,"Nov 1, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,87a6e13407dd22fb
-interestOverTime,matcha,US,today 3-m,2026-11-02T00:00:00.000Z,"Nov 2, 2026",63,false,,,,,,2026-12-11T12:31:52.721Z,3f9819e6dd834d0a
-interestOverTime,matcha,US,today 3-m,2026-11-03T00:00:00.000Z,"Nov 3, 2026",64,false,,,,,,2026-12-11T12:31:52.721Z,8f2046e4652d4d97
-interestOverTime,matcha,US,today 3-m,2026-11-04T00:00:00.000Z,"Nov 4, 2026",58,false,,,,,,2026-12-11T12:31:52.721Z,39713503e74c57bc
-interestOverTime,matcha,US,today 3-m,2026-11-05T00:00:00.000Z,"Nov 5, 2026",71,false,,,,,,2026-12-11T12:31:52.721Z,7fa01aa3aae41de8
-interestOverTime,matcha,US,today 3-m,2026-11-06T00:00:00.000Z,"Nov 6, 2026",73,false,,,,,,2026-12-11T12:31:52.721Z,1b7df4e21d95a6ff
-interestOverTime,matcha,US,today 3-m,2026-11-07T00:00:00.000Z,"Nov 7, 2026",91,false,,,,,,2026-12-11T12:31:52.721Z,a93556035c21031a
-interestOverTime,matcha,US,today 3-m,2026-11-08T00:00:00.000Z,"Nov 8, 2026",90,false,,,,,,2026-12-11T12:31:52.721Z,07baaf012c865798
-interestOverTime,matcha,US,today 3-m,2026-11-09T00:00:00.000Z,"Nov 9, 2026",71,false,,,,,,2026-12-11T12:31:52.721Z,3fe14ba06f93fbf4
-interestOverTime,matcha,US,today 3-m,2026-11-10T00:00:00.000Z,"Nov 10, 2026",71,false,,,,,,2026-12-11T12:31:52.721Z,72fef4b4eca7246f
-interestOverTime,matcha,US,today 3-m,2026-11-11T00:00:00.000Z,"Nov 11, 2026",82,false,,,,,,2026-12-11T12:31:52.721Z,3d0af37d2c7a34e2
-interestOverTime,matcha,US,today 3-m,2026-11-12T00:00:00.000Z,"Nov 12, 2026",71,false,,,,,,2026-12-11T12:31:52.721Z,2760dd882e632baf
-interestOverTime,matcha,US,today 3-m,2026-11-13T00:00:00.000Z,"Nov 13, 2026",70,false,,,,,,2026-12-11T12:31:52.721Z,4c8e95c77f9ab816
-interestOverTime,matcha,US,today 3-m,2026-11-14T00:00:00.000Z,"Nov 14, 2026",92,false,,,,,,2026-12-11T12:31:52.721Z,373e73513ac79713
-interestOverTime,matcha,US,today 3-m,2026-11-15T00:00:00.000Z,"Nov 15, 2026",90,false,,,,,,2026-12-11T12:31:52.721Z,5002533d2aa987eb
-interestOverTime,matcha,US,today 3-m,2026-11-16T00:00:00.000Z,"Nov 16, 2026",73,false,,,,,,2026-12-11T12:31:52.721Z,e826db74cd0ad722
-interestOverTime,matcha,US,today 3-m,2026-11-17T00:00:00.000Z,"Nov 17, 2026",76,false,,,,,,2026-12-11T12:31:52.721Z,e3b5516ff12149d1
-interestOverTime,matcha,US,today 3-m,2026-11-18T00:00:00.000Z,"Nov 18, 2026",70,false,,,,,,2026-12-11T12:31:52.721Z,9cb8cde3fe100ab5
-interestOverTime,matcha,US,today 3-m,2026-11-19T00:00:00.000Z,"Nov 19, 2026",71,false,,,,,,2026-12-11T12:31:52.721Z,6500e812969bee0a
-interestOverTime,matcha,US,today 3-m,2026-11-20T00:00:00.000Z,"Nov 20, 2026",77,false,,,,,,2026-12-11T12:31:52.721Z,391ef048dc217106
-interestOverTime,matcha,US,today 3-m,2026-11-21T00:00:00.000Z,"Nov 21, 2026",92,false,,,,,,2026-12-11T12:31:52.721Z,27efb61158204e20
-interestOverTime,matcha,US,today 3-m,2026-11-22T00:00:00.000Z,"Nov 22, 2026",92,false,,,,,,2026-12-11T12:31:52.721Z,a7bc1cff4404c5e2
-interestOverTime,matcha,US,today 3-m,2026-11-23T00:00:00.000Z,"Nov 23, 2026",73,false,,,,,,2026-12-11T12:31:52.721Z,309528f9a8c7651e
-interestOverTime,matcha,US,today 3-m,2026-11-24T00:00:00.000Z,"Nov 24, 2026",76,false,,,,,,2026-12-11T12:31:52.721Z,cbc19f0b46376fe6
-interestOverTime,matcha,US,today 3-m,2026-11-25T00:00:00.000Z,"Nov 25, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,671a9e691a687e40
-interestOverTime,matcha,US,today 3-m,2026-11-26T00:00:00.000Z,"Nov 26, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,131a3fe39c9d73d4
-interestOverTime,matcha,US,today 3-m,2026-11-27T00:00:00.000Z,"Nov 27, 2026",91,false,,,,,,2026-12-11T12:31:52.721Z,8b7305dc0f1e24de
-interestOverTime,matcha,US,today 3-m,2026-11-28T00:00:00.000Z,"Nov 28, 2026",90,false,,,,,,2026-12-11T12:31:52.721Z,afc285d5623c5f33
-interestOverTime,matcha,US,today 3-m,2026-11-29T00:00:00.000Z,"Nov 29, 2026",91,false,,,,,,2026-12-11T12:31:52.721Z,ddd13fcb746d12de
-interestOverTime,matcha,US,today 3-m,2026-11-30T00:00:00.000Z,"Nov 30, 2026",73,false,,,,,,2026-12-11T12:31:52.721Z,d18bf65fb34687ec
-interestOverTime,matcha,US,today 3-m,2026-12-01T00:00:00.000Z,"Dec 1, 2026",73,false,,,,,,2026-12-11T12:31:52.721Z,c608f72e305465a2
-interestOverTime,matcha,US,today 3-m,2026-12-02T00:00:00.000Z,"Dec 2, 2026",70,false,,,,,,2026-12-11T12:31:52.721Z,cad8f30ebd9f5266
-interestOverTime,matcha,US,today 3-m,2026-12-03T00:00:00.000Z,"Dec 3, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,0c889cb3231d75c0
-interestOverTime,matcha,US,today 3-m,2026-12-04T00:00:00.000Z,"Dec 4, 2026",75,false,,,,,,2026-12-11T12:31:52.721Z,5ed11af6148f4c46
-interestOverTime,matcha,US,today 3-m,2026-12-05T00:00:00.000Z,"Dec 5, 2026",99,false,,,,,,2026-12-11T12:31:52.721Z,518e6253076e9c3b
-interestOverTime,matcha,US,today 3-m,2026-12-06T00:00:00.000Z,"Dec 6, 2026",97,false,,,,,,2026-12-11T12:31:52.721Z,dbb4fd3e96b6522e
-interestOverTime,matcha,US,today 3-m,2026-12-07T00:00:00.000Z,"Dec 7, 2026",74,false,,,,,,2026-12-11T12:31:52.721Z,59b41ab5bc90c5d0
-interestOverTime,matcha,US,today 3-m,2026-12-08T00:00:00.000Z,"Dec 8, 2026",78,false,,,,,,2026-12-11T12:31:52.721Z,7465c8a46aa4f4ba
-interestOverTime,matcha,US,today 3-m,2026-12-09T00:00:00.000Z,"Dec 9, 2026",77,false,,,,,,2026-12-11T12:31:52.721Z,0855031552ba7c9b
-interestOverTime,matcha,US,today 3-m,2026-12-10T00:00:00.000Z,"Dec 10, 2026",79,false,,,,,,2026-12-11T12:31:52.721Z,af1c0f7245923e35
-interestOverTime,matcha,US,today 3-m,2026-12-11T00:00:00.000Z,"Dec 11, 2026",64,true,,,,,,2026-12-11T12:31:52.721Z,7c7043b35dfd83c1
-relatedQueries,matcha,US,,,,100,,top,0,matcha me,100,https://trends.google.com/trends/explore?q=matcha+me&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,8bbd0484a8adc9ea
-relatedQueries,matcha,US,,,,91,,top,1,matcha latte,91,https://trends.google.com/trends/explore?q=matcha+latte&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,502015e8212934f6
-relatedQueries,matcha,US,,,,85,,top,2,matcha near me,85,https://trends.google.com/trends/explore?q=matcha+near+me&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,95c93dd78180aba1
-relatedQueries,matcha,US,,,,76,,top,3,what is matcha,76,https://trends.google.com/trends/explore?q=what+is+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,73cc2e271d7418bc
-relatedQueries,matcha,US,,,,75,,top,4,matcha tea,75,https://trends.google.com/trends/explore?q=matcha+tea&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,9f458416ec4fbaad
-relatedQueries,matcha,US,,,,74,,top,5,matcha starbucks,74,https://trends.google.com/trends/explore?q=matcha+starbucks&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,d0bdeb29fcb9fbb7
-relatedQueries,matcha,US,,,,63,,top,6,best matcha,63,https://trends.google.com/trends/explore?q=best+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,fd6478cbeb3ee2b2
-relatedQueries,matcha,US,,,,61,,top,7,matcha caffeine,61,https://trends.google.com/trends/explore?q=matcha+caffeine&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,3e409862fe4ff172
-relatedQueries,matcha,US,,,,55,,top,8,matcha powder,55,https://trends.google.com/trends/explore?q=matcha+powder&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,66b91ef8222d5de9
-relatedQueries,matcha,US,,,,42,,top,9,matcha green,42,https://trends.google.com/trends/explore?q=matcha+green&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,bc6e7a918b4e0f30
-relatedQueries,matcha,US,,,,34,,top,10,matcha drink,34,https://trends.google.com/trends/explore?q=matcha+drink&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,246c9c27b97bcf5b
-relatedQueries,matcha,US,,,,34,,top,11,how to make matcha,34,https://trends.google.com/trends/explore?q=how+to+make+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,ba332a60ae8e6063
-relatedQueries,matcha,US,,,,27,,top,12,matcha green tea,27,https://trends.google.com/trends/explore?q=matcha+green+tea&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,742de0fb62b854ac
-relatedQueries,matcha,US,,,,25,,top,13,matcha recipe,25,https://trends.google.com/trends/explore?q=matcha+recipe&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,09105c191af7a264
-relatedQueries,matcha,US,,,,24,,top,14,strawberry matcha,24,https://trends.google.com/trends/explore?q=strawberry+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,da333ab79d181520
-relatedQueries,matcha,US,,,,23,,top,15,caffeine in matcha,23,https://trends.google.com/trends/explore?q=caffeine+in+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,d40d17046bd5be5c
-relatedQueries,matcha,US,,,,22,,top,16,matcha set,22,https://trends.google.com/trends/explore?q=matcha+set&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,dac4f1029abbb9b9
-relatedQueries,matcha,US,,,,22,,top,17,does matcha have caffeine,22,https://trends.google.com/trends/explore?q=does+matcha+have+caffeine&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,1abed6920ff8eb70
-relatedQueries,matcha,US,,,,19,,top,18,banana matcha,19,https://trends.google.com/trends/explore?q=banana+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,416598e7c0450503
-relatedQueries,matcha,US,,,,19,,top,19,is matcha tea,19,https://trends.google.com/trends/explore?q=is+matcha+tea&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,2b0645eca0fa68dd
-relatedQueries,matcha,US,,,,17,,top,20,what is a matcha,17,https://trends.google.com/trends/explore?q=what+is+a+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,f9557b362fb014bf
-relatedQueries,matcha,US,,,,16,,top,21,matcha benefits,16,https://trends.google.com/trends/explore?q=matcha+benefits&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,5596ad532ef45322
-relatedQueries,matcha,US,,,,14,,top,22,ceremonial matcha,14,https://trends.google.com/trends/explore?q=ceremonial+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,e1b910f6cec672c4
-relatedQueries,matcha,US,,,,14,,top,23,matcha whisk,14,https://trends.google.com/trends/explore?q=matcha+whisk&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,83f2de4c1f777290
-relatedQueries,matcha,US,,,,13,,top,24,how much caffeine in matcha,13,https://trends.google.com/trends/explore?q=how+much+caffeine+in+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,289aee1e4b3934e1
-relatedQueries,matcha,US,,,,2650,,rising,0,matcha advent calendar,"+2,650%",https://trends.google.com/trends/explore?q=matcha+advent+calendar&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,0e539115cf7e2289
-relatedQueries,matcha,US,,,,1600,,rising,1,sugar cookie matcha,"+1,600%",https://trends.google.com/trends/explore?q=sugar+cookie+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,7448bea09bf44442
-relatedQueries,matcha,US,,,,950,,rising,2,matcha baby shirt zara,+950%,https://trends.google.com/trends/explore?q=matcha+baby+shirt+zara&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,faeb99498037684c
-relatedQueries,matcha,US,,,,550,,rising,3,matcha sambas,+550%,https://trends.google.com/trends/explore?q=matcha+sambas&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,bac23fd6e4cc3ed3
-relatedQueries,matcha,US,,,,350,,rising,4,adidas samba matcha,+350%,https://trends.google.com/trends/explore?q=adidas+samba+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,4fc7bbccecbd8607
-relatedQueries,matcha,US,,,,300,,rising,5,cookie butter matcha,+300%,https://trends.google.com/trends/explore?q=cookie+butter+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,9acde56cd23f4a54
-relatedQueries,matcha,US,,,,180,,rising,6,rok matcha nyc,+180%,https://trends.google.com/trends/explore?q=rok+matcha+nyc&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,cde6b412a599f2fd
-relatedQueries,matcha,US,,,,100,,rising,7,banana bread matcha starbucks,+100%,https://trends.google.com/trends/explore?q=banana+bread+matcha+starbucks&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,69c00861c76a45cf
-relatedQueries,matcha,US,,,,90,,rising,8,matcha mama,+90%,https://trends.google.com/trends/explore?q=matcha+mama&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,8dd80f34d1663404
-relatedQueries,matcha,US,,,,90,,rising,9,yoshi matcha liqueur,+90%,https://trends.google.com/trends/explore?q=yoshi+matcha+liqueur&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,a2347c7742990777
-relatedQueries,matcha,US,,,,90,,rising,10,matsu matcha,+90%,https://trends.google.com/trends/explore?q=matsu+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,83d6ab379ba264e5
-relatedQueries,matcha,US,,,,90,,rising,11,iced banana bread matcha,+90%,https://trends.google.com/trends/explore?q=iced+banana+bread+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,cc5b96521fe7a806
-relatedQueries,matcha,US,,,,80,,rising,12,banana bread matcha,+80%,https://trends.google.com/trends/explore?q=banana+bread+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,e00496c40ee1b90c
-relatedQueries,matcha,US,,,,70,,rising,13,buji matcha,+70%,https://trends.google.com/trends/explore?q=buji+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,e103312b4e22090f
-relatedQueries,matcha,US,,,,70,,rising,14,rockys matcha,+70%,https://trends.google.com/trends/explore?q=rockys+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,af4167226c5111ba
-relatedQueries,matcha,US,,,,60,,rising,15,salsa matcha,+60%,https://trends.google.com/trends/explore?q=salsa+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,5f51e9920e2d3868
-relatedQueries,matcha,US,,,,60,,rising,16,matcha making kit,+60%,https://trends.google.com/trends/explore?q=matcha+making+kit&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,0419d64f69ee0d30
-relatedQueries,matcha,US,,,,50,,rising,17,rocky matcha,+50%,https://trends.google.com/trends/explore?q=rocky+matcha&date=today+3-m&geo=US,2026-12-11T12:31:52.721Z,aa2b1e8266b53c7a
-interestOverTime,pickleball,US,today 3-m,2026-09-11T00:00:00.000Z,"Sep 11, 2026",86,false,,,,,,2026-12-11T12:31:57.102Z,720b2eb8d29eabde
-interestOverTime,pickleball,US,today 3-m,2026-09-12T00:00:00.000Z,"Sep 12, 2026",100,false,,,,,,2026-12-11T12:31:57.102Z,2e735d47a51fbb09
-interestOverTime,pickleball,US,today 3-m,2026-09-13T00:00:00.000Z,"Sep 13, 2026",95,false,,,,,,2026-12-11T12:31:57.102Z,b5819386d6c29237
-interestOverTime,pickleball,US,today 3-m,2026-09-14T00:00:00.000Z,"Sep 14, 2026",85,false,,,,,,2026-12-11T12:31:57.102Z,266b21b28f1325e3
-interestOverTime,pickleball,US,today 3-m,2026-09-15T00:00:00.000Z,"Sep 15, 2026",80,false,,,,,,2026-12-11T12:31:57.102Z,76c33655bd52ba64
-interestOverTime,pickleball,US,today 3-m,2026-09-16T00:00:00.000Z,"Sep 16, 2026",88,false,,,,,,2026-12-11T12:31:57.102Z,2d43e208b6fad7b2
-interestOverTime,pickleball,US,today 3-m,2026-09-17T00:00:00.000Z,"Sep 17, 2026",78,false,,,,,,2026-12-11T12:31:57.102Z,dc59770efc6b7552
-interestOverTime,pickleball,US,today 3-m,2026-09-18T00:00:00.000Z,"Sep 18, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,7dc5d33a8cd7392a
-interestOverTime,pickleball,US,today 3-m,2026-09-19T00:00:00.000Z,"Sep 19, 2026",94,false,,,,,,2026-12-11T12:31:57.102Z,74e422ba1831325a
-interestOverTime,pickleball,US,today 3-m,2026-09-20T00:00:00.000Z,"Sep 20, 2026",88,false,,,,,,2026-12-11T12:31:57.102Z,b513d97f0834d124
-interestOverTime,pickleball,US,today 3-m,2026-09-21T00:00:00.000Z,"Sep 21, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,369513482dc06692
-interestOverTime,pickleball,US,today 3-m,2026-09-22T00:00:00.000Z,"Sep 22, 2026",88,false,,,,,,2026-12-11T12:31:57.102Z,e8e8f5760f06a0ef
-interestOverTime,pickleball,US,today 3-m,2026-09-23T00:00:00.000Z,"Sep 23, 2026",81,false,,,,,,2026-12-11T12:31:57.102Z,8dae4fdf801175c8
-interestOverTime,pickleball,US,today 3-m,2026-09-24T00:00:00.000Z,"Sep 24, 2026",81,false,,,,,,2026-12-11T12:31:57.102Z,5bfffe0887b69aee
-interestOverTime,pickleball,US,today 3-m,2026-09-25T00:00:00.000Z,"Sep 25, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,3286df31d12d3195
-interestOverTime,pickleball,US,today 3-m,2026-09-26T00:00:00.000Z,"Sep 26, 2026",94,false,,,,,,2026-12-11T12:31:57.102Z,2525577eb7b25d4e
-interestOverTime,pickleball,US,today 3-m,2026-09-27T00:00:00.000Z,"Sep 27, 2026",87,false,,,,,,2026-12-11T12:31:57.102Z,cde33621bba4567a
-interestOverTime,pickleball,US,today 3-m,2026-09-28T00:00:00.000Z,"Sep 28, 2026",87,false,,,,,,2026-12-11T12:31:57.102Z,b4cd04988492c095
-interestOverTime,pickleball,US,today 3-m,2026-09-29T00:00:00.000Z,"Sep 29, 2026",81,false,,,,,,2026-12-11T12:31:57.102Z,a1b92dc20aa67aa8
-interestOverTime,pickleball,US,today 3-m,2026-09-30T00:00:00.000Z,"Sep 30, 2026",85,false,,,,,,2026-12-11T12:31:57.102Z,dc9a439bba9ec0be
-interestOverTime,pickleball,US,today 3-m,2026-10-01T00:00:00.000Z,"Oct 1, 2026",86,false,,,,,,2026-12-11T12:31:57.102Z,3bb4da4e41da9d71
-interestOverTime,pickleball,US,today 3-m,2026-10-02T00:00:00.000Z,"Oct 2, 2026",87,false,,,,,,2026-12-11T12:31:57.102Z,8052595b66a55bc9
-interestOverTime,pickleball,US,today 3-m,2026-10-03T00:00:00.000Z,"Oct 3, 2026",94,false,,,,,,2026-12-11T12:31:57.102Z,633f3c1412a2a67f
-interestOverTime,pickleball,US,today 3-m,2026-10-04T00:00:00.000Z,"Oct 4, 2026",91,false,,,,,,2026-12-11T12:31:57.102Z,76376da7bb9c5334
-interestOverTime,pickleball,US,today 3-m,2026-10-05T00:00:00.000Z,"Oct 5, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,8bb4154fb4ea3fda
-interestOverTime,pickleball,US,today 3-m,2026-10-06T00:00:00.000Z,"Oct 6, 2026",86,false,,,,,,2026-12-11T12:31:57.102Z,0582e1bcf26e1386
-interestOverTime,pickleball,US,today 3-m,2026-10-07T00:00:00.000Z,"Oct 7, 2026",92,false,,,,,,2026-12-11T12:31:57.102Z,f1709c8642f7fcc8
-interestOverTime,pickleball,US,today 3-m,2026-10-08T00:00:00.000Z,"Oct 8, 2026",90,false,,,,,,2026-12-11T12:31:57.102Z,74b7023f9846677b
-interestOverTime,pickleball,US,today 3-m,2026-10-09T00:00:00.000Z,"Oct 9, 2026",92,false,,,,,,2026-12-11T12:31:57.102Z,7707872f14545334
-interestOverTime,pickleball,US,today 3-m,2026-10-10T00:00:00.000Z,"Oct 10, 2026",98,false,,,,,,2026-12-11T12:31:57.102Z,55a03320267cd997
-interestOverTime,pickleball,US,today 3-m,2026-10-11T00:00:00.000Z,"Oct 11, 2026",90,false,,,,,,2026-12-11T12:31:57.102Z,1a27b9041e6e31eb
-interestOverTime,pickleball,US,today 3-m,2026-10-12T00:00:00.000Z,"Oct 12, 2026",88,false,,,,,,2026-12-11T12:31:57.102Z,e9bb031a88c6629d
-interestOverTime,pickleball,US,today 3-m,2026-10-13T00:00:00.000Z,"Oct 13, 2026",95,false,,,,,,2026-12-11T12:31:57.102Z,1115389ded8d653f
-interestOverTime,pickleball,US,today 3-m,2026-10-14T00:00:00.000Z,"Oct 14, 2026",86,false,,,,,,2026-12-11T12:31:57.102Z,0dd020c7c5060e2e
-interestOverTime,pickleball,US,today 3-m,2026-10-15T00:00:00.000Z,"Oct 15, 2026",87,false,,,,,,2026-12-11T12:31:57.102Z,6757537f8235dfa2
-interestOverTime,pickleball,US,today 3-m,2026-10-16T00:00:00.000Z,"Oct 16, 2026",84,false,,,,,,2026-12-11T12:31:57.102Z,adcc67daf02326e2
-interestOverTime,pickleball,US,today 3-m,2026-10-17T00:00:00.000Z,"Oct 17, 2026",86,false,,,,,,2026-12-11T12:31:57.102Z,e364a669ba24a8b4
-interestOverTime,pickleball,US,today 3-m,2026-10-18T00:00:00.000Z,"Oct 18, 2026",86,false,,,,,,2026-12-11T12:31:57.102Z,3e8fea773925879a
-interestOverTime,pickleball,US,today 3-m,2026-10-19T00:00:00.000Z,"Oct 19, 2026",78,false,,,,,,2026-12-11T12:31:57.102Z,e937fa9831edcec5
-interestOverTime,pickleball,US,today 3-m,2026-10-20T00:00:00.000Z,"Oct 20, 2026",74,false,,,,,,2026-12-11T12:31:57.102Z,fedf9ec6212791b9
-interestOverTime,pickleball,US,today 3-m,2026-10-21T00:00:00.000Z,"Oct 21, 2026",74,false,,,,,,2026-12-11T12:31:57.102Z,43cc71e949b9ef63
-interestOverTime,pickleball,US,today 3-m,2026-10-22T00:00:00.000Z,"Oct 22, 2026",78,false,,,,,,2026-12-11T12:31:57.102Z,f9c3da5f147be85c
-interestOverTime,pickleball,US,today 3-m,2026-10-23T00:00:00.000Z,"Oct 23, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,79e348ab8bd02764
-interestOverTime,pickleball,US,today 3-m,2026-10-24T00:00:00.000Z,"Oct 24, 2026",87,false,,,,,,2026-12-11T12:31:57.102Z,493afa1cf06db847
-interestOverTime,pickleball,US,today 3-m,2026-10-25T00:00:00.000Z,"Oct 25, 2026",77,false,,,,,,2026-12-11T12:31:57.102Z,cecdb9e09f28c76c
-interestOverTime,pickleball,US,today 3-m,2026-10-26T00:00:00.000Z,"Oct 26, 2026",77,false,,,,,,2026-12-11T12:31:57.102Z,25f1b31e7353726f
-interestOverTime,pickleball,US,today 3-m,2026-10-27T00:00:00.000Z,"Oct 27, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,5bb85503556e864a
-interestOverTime,pickleball,US,today 3-m,2026-10-28T00:00:00.000Z,"Oct 28, 2026",74,false,,,,,,2026-12-11T12:31:57.102Z,b655c1882e0c4829
-interestOverTime,pickleball,US,today 3-m,2026-10-29T00:00:00.000Z,"Oct 29, 2026",72,false,,,,,,2026-12-11T12:31:57.102Z,8160b398926d59ec
-interestOverTime,pickleball,US,today 3-m,2026-10-30T00:00:00.000Z,"Oct 30, 2026",76,false,,,,,,2026-12-11T12:31:57.102Z,98a76fc96f69878a
-interestOverTime,pickleball,US,today 3-m,2026-10-31T00:00:00.000Z,"Oct 31, 2026",80,false,,,,,,2026-12-11T12:31:57.102Z,8790e8f282632f8b
-interestOverTime,pickleball,US,today 3-m,2026-11-01T00:00:00.000Z,"Nov 1, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,ef945920cf3f805b
-interestOverTime,pickleball,US,today 3-m,2026-11-02T00:00:00.000Z,"Nov 2, 2026",78,false,,,,,,2026-12-11T12:31:57.102Z,947c66c304af1ebc
-interestOverTime,pickleball,US,today 3-m,2026-11-03T00:00:00.000Z,"Nov 3, 2026",72,false,,,,,,2026-12-11T12:31:57.102Z,49c7ddb0afaf8c09
-interestOverTime,pickleball,US,today 3-m,2026-11-04T00:00:00.000Z,"Nov 4, 2026",65,false,,,,,,2026-12-11T12:31:57.102Z,e78892d120907bfd
-interestOverTime,pickleball,US,today 3-m,2026-11-05T00:00:00.000Z,"Nov 5, 2026",78,false,,,,,,2026-12-11T12:31:57.102Z,f5d5e7362ac6659c
-interestOverTime,pickleball,US,today 3-m,2026-11-06T00:00:00.000Z,"Nov 6, 2026",80,false,,,,,,2026-12-11T12:31:57.102Z,6b32fa2886ea5292
-interestOverTime,pickleball,US,today 3-m,2026-11-07T00:00:00.000Z,"Nov 7, 2026",96,false,,,,,,2026-12-11T12:31:57.102Z,f2b71f3fb8615a45
-interestOverTime,pickleball,US,today 3-m,2026-11-08T00:00:00.000Z,"Nov 8, 2026",93,false,,,,,,2026-12-11T12:31:57.102Z,b8b6e71572767071
-interestOverTime,pickleball,US,today 3-m,2026-11-09T00:00:00.000Z,"Nov 9, 2026",80,false,,,,,,2026-12-11T12:31:57.102Z,c016c3f1f592dc9d
-interestOverTime,pickleball,US,today 3-m,2026-11-10T00:00:00.000Z,"Nov 10, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,8e3980f0f7b31c8b
-interestOverTime,pickleball,US,today 3-m,2026-11-11T00:00:00.000Z,"Nov 11, 2026",81,false,,,,,,2026-12-11T12:31:57.102Z,ac9a402fd31451c7
-interestOverTime,pickleball,US,today 3-m,2026-11-12T00:00:00.000Z,"Nov 12, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,ea252b840120735c
-interestOverTime,pickleball,US,today 3-m,2026-11-13T00:00:00.000Z,"Nov 13, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,d7d59e4466bd8abd
-interestOverTime,pickleball,US,today 3-m,2026-11-14T00:00:00.000Z,"Nov 14, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,9c392d623bc48399
-interestOverTime,pickleball,US,today 3-m,2026-11-15T00:00:00.000Z,"Nov 15, 2026",81,false,,,,,,2026-12-11T12:31:57.102Z,f53515422db90483
-interestOverTime,pickleball,US,today 3-m,2026-11-16T00:00:00.000Z,"Nov 16, 2026",74,false,,,,,,2026-12-11T12:31:57.102Z,d92d2fb08a7f7d0e
-interestOverTime,pickleball,US,today 3-m,2026-11-17T00:00:00.000Z,"Nov 17, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,50522049f1e6b7cd
-interestOverTime,pickleball,US,today 3-m,2026-11-18T00:00:00.000Z,"Nov 18, 2026",77,false,,,,,,2026-12-11T12:31:57.102Z,33fce6898c71b34a
-interestOverTime,pickleball,US,today 3-m,2026-11-19T00:00:00.000Z,"Nov 19, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,c98e49c092ca2218
-interestOverTime,pickleball,US,today 3-m,2026-11-20T00:00:00.000Z,"Nov 20, 2026",79,false,,,,,,2026-12-11T12:31:57.102Z,058df3a30bdf8308
-interestOverTime,pickleball,US,today 3-m,2026-11-21T00:00:00.000Z,"Nov 21, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,e2ef42bc53dddff5
-interestOverTime,pickleball,US,today 3-m,2026-11-22T00:00:00.000Z,"Nov 22, 2026",85,false,,,,,,2026-12-11T12:31:57.102Z,238aab3034e5b8ae
-interestOverTime,pickleball,US,today 3-m,2026-11-23T00:00:00.000Z,"Nov 23, 2026",79,false,,,,,,2026-12-11T12:31:57.102Z,23a220e63e146baf
-interestOverTime,pickleball,US,today 3-m,2026-11-24T00:00:00.000Z,"Nov 24, 2026",77,false,,,,,,2026-12-11T12:31:57.102Z,5789cf7e27ab9d6b
-interestOverTime,pickleball,US,today 3-m,2026-11-25T00:00:00.000Z,"Nov 25, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,a344fa9fa6ccfba7
-interestOverTime,pickleball,US,today 3-m,2026-11-26T00:00:00.000Z,"Nov 26, 2026",74,false,,,,,,2026-12-11T12:31:57.102Z,b43e1db74cde4ad5
-interestOverTime,pickleball,US,today 3-m,2026-11-27T00:00:00.000Z,"Nov 27, 2026",99,false,,,,,,2026-12-11T12:31:57.102Z,465c4906dd9e1646
-interestOverTime,pickleball,US,today 3-m,2026-11-28T00:00:00.000Z,"Nov 28, 2026",94,false,,,,,,2026-12-11T12:31:57.102Z,03bd7ddc37a6955a
-interestOverTime,pickleball,US,today 3-m,2026-11-29T00:00:00.000Z,"Nov 29, 2026",87,false,,,,,,2026-12-11T12:31:57.102Z,67c6a61320b3278b
-interestOverTime,pickleball,US,today 3-m,2026-11-30T00:00:00.000Z,"Nov 30, 2026",84,false,,,,,,2026-12-11T12:31:57.102Z,6e027430a2f3407b
-interestOverTime,pickleball,US,today 3-m,2026-12-01T00:00:00.000Z,"Dec 1, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,418bbd55eda886af
-interestOverTime,pickleball,US,today 3-m,2026-12-02T00:00:00.000Z,"Dec 2, 2026",71,false,,,,,,2026-12-11T12:31:57.102Z,f6133d24750442be
-interestOverTime,pickleball,US,today 3-m,2026-12-03T00:00:00.000Z,"Dec 3, 2026",72,false,,,,,,2026-12-11T12:31:57.102Z,a056c0e7a84b7def
-interestOverTime,pickleball,US,today 3-m,2026-12-04T00:00:00.000Z,"Dec 4, 2026",73,false,,,,,,2026-12-11T12:31:57.102Z,1d0cc6104e03c9c9
-interestOverTime,pickleball,US,today 3-m,2026-12-05T00:00:00.000Z,"Dec 5, 2026",84,false,,,,,,2026-12-11T12:31:57.102Z,e2090c4b3503aae9
-interestOverTime,pickleball,US,today 3-m,2026-12-06T00:00:00.000Z,"Dec 6, 2026",83,false,,,,,,2026-12-11T12:31:57.102Z,84367676e7638b77
-interestOverTime,pickleball,US,today 3-m,2026-12-07T00:00:00.000Z,"Dec 7, 2026",75,false,,,,,,2026-12-11T12:31:57.102Z,22af71be40a29d26
-interestOverTime,pickleball,US,today 3-m,2026-12-08T00:00:00.000Z,"Dec 8, 2026",76,false,,,,,,2026-12-11T12:31:57.102Z,14e1198ba6c03791
-interestOverTime,pickleball,US,today 3-m,2026-12-09T00:00:00.000Z,"Dec 9, 2026",78,false,,,,,,2026-12-11T12:31:57.102Z,119c61f9779f8dae
-interestOverTime,pickleball,US,today 3-m,2026-12-10T00:00:00.000Z,"Dec 10, 2026",76,false,,,,,,2026-12-11T12:31:57.102Z,cd2a58c44052bb11
-interestOverTime,pickleball,US,today 3-m,2026-12-11T00:00:00.000Z,"Dec 11, 2026",71,true,,,,,,2026-12-11T12:31:57.102Z,cb02d5ac6e2e78ba
-relatedQueries,pickleball,US,,,,100,,top,0,pickleball paddle,100,https://trends.google.com/trends/explore?q=pickleball+paddle&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,98882240a8edb9f2
-relatedQueries,pickleball,US,,,,69,,top,1,pickleball courts,69,https://trends.google.com/trends/explore?q=pickleball+courts&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,243a06b359fff56c
-relatedQueries,pickleball,US,,,,49,,top,2,pickleball court,49,https://trends.google.com/trends/explore?q=pickleball+court&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,2d76964a904444a6
-relatedQueries,pickleball,US,,,,46,,top,3,pickleball near me,46,https://trends.google.com/trends/explore?q=pickleball+near+me&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,d97eb33b4cab7ce5
-relatedQueries,pickleball,US,,,,43,,top,4,pickleball paddles,43,https://trends.google.com/trends/explore?q=pickleball+paddles&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,5dbaec6c30e8b222
-relatedQueries,pickleball,US,,,,37,,top,5,pickleball shoes,37,https://trends.google.com/trends/explore?q=pickleball+shoes&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,341fb16682051ae4
-relatedQueries,pickleball,US,,,,33,,top,6,what is pickleball,33,https://trends.google.com/trends/explore?q=what+is+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,656c47d231b7f34d
-relatedQueries,pickleball,US,,,,30,,top,7,indoor pickleball,30,https://trends.google.com/trends/explore?q=indoor+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,aa5737ad3cc2ed69
-relatedQueries,pickleball,US,,,,27,,top,8,pickleball ball,27,https://trends.google.com/trends/explore?q=pickleball+ball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,4c0490b02b23b06c
-relatedQueries,pickleball,US,,,,20,,top,9,pickle,20,https://trends.google.com/trends/explore?q=pickle&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,29d634bbeca1bfe9
-relatedQueries,pickleball,US,,,,19,,top,10,pickleball tournament,19,https://trends.google.com/trends/explore?q=pickleball+tournament&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,1a22fbc23b72a2c2
-relatedQueries,pickleball,US,,,,17,,top,11,pickleball courts near me,17,https://trends.google.com/trends/explore?q=pickleball+courts+near+me&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,d5666cbdfb12ab97
-relatedQueries,pickleball,US,,,,15,,top,12,joola pickleball,15,https://trends.google.com/trends/explore?q=joola+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,8e185ccdce0702db
-relatedQueries,pickleball,US,,,,15,,top,13,joola,15,https://trends.google.com/trends/explore?q=joola&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,e3e5b4453c24793f
-relatedQueries,pickleball,US,,,,12,,top,14,pickleball rules,12,https://trends.google.com/trends/explore?q=pickleball+rules&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,467c5465b66675e5
-relatedQueries,pickleball,US,,,,12,,top,15,selkirk pickleball,12,https://trends.google.com/trends/explore?q=selkirk+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,a1c3fecff5bf330d
-relatedQueries,pickleball,US,,,,12,,top,16,selkirk,12,https://trends.google.com/trends/explore?q=selkirk&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,31677552d29801b0
-relatedQueries,pickleball,US,,,,12,,top,17,pickleball set,12,https://trends.google.com/trends/explore?q=pickleball+set&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,648d8548e366cbce
-relatedQueries,pickleball,US,,,,11,,top,18,pickleball bag,11,https://trends.google.com/trends/explore?q=pickleball+bag&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,2c03140143262634
-relatedQueries,pickleball,US,,,,11,,top,19,pickleball net,11,https://trends.google.com/trends/explore?q=pickleball+net&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,b6ac8b0147738e72
-relatedQueries,pickleball,US,,,,10,,top,20,best pickleball paddle,10,https://trends.google.com/trends/explore?q=best+pickleball+paddle&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,1a49e02216fd50f3
-relatedQueries,pickleball,US,,,,9,,top,21,pickle ball,9,https://trends.google.com/trends/explore?q=pickle+ball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,6343345bd0281f45
-relatedQueries,pickleball,US,,,,9,,top,22,friday pickleball,9,https://trends.google.com/trends/explore?q=friday+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,8d6886f63cb971b2
-relatedQueries,pickleball,US,,,,9,,top,23,joola pickleball paddle,9,https://trends.google.com/trends/explore?q=joola+pickleball+paddle&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,bdbbb57266c07641
-relatedQueries,pickleball,US,,,,9,,top,24,pickleball tournaments,9,https://trends.google.com/trends/explore?q=pickleball+tournaments&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,79c1f51519b6a1ee
-relatedQueries,pickleball,US,,,,15850,,rising,0,maria ford pickleball,Breakout,https://trends.google.com/trends/explore?q=maria+ford+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,5d3d0dc3f8fcbaa5
-relatedQueries,pickleball,US,,,,8250,,rising,1,pickaro pickleball,Breakout,https://trends.google.com/trends/explore?q=pickaro+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,caff8f3709b31d3b
-relatedQueries,pickleball,US,,,,600,,rising,2,a pickleball christmas,+600%,https://trends.google.com/trends/explore?q=a+pickleball+christmas&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,e8b21dfe58db0935
-relatedQueries,pickleball,US,,,,400,,rising,3,pickleball christmas,+400%,https://trends.google.com/trends/explore?q=pickleball+christmas&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,9334d9382eb5010b
-relatedQueries,pickleball,US,,,,250,,rising,4,cpl pickleball,+250%,https://trends.google.com/trends/explore?q=cpl+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,f3babd8c98174fda
-relatedQueries,pickleball,US,,,,110,,rising,5,pickleball gifts,+110%,https://trends.google.com/trends/explore?q=pickleball+gifts&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,9e744039c78262a7
-relatedQueries,pickleball,US,,,,90,,rising,6,ppa pickleball,+90%,https://trends.google.com/trends/explore?q=ppa+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,dd26276688e58b6a
-relatedQueries,pickleball,US,,,,80,,rising,7,pilla pickleball glasses,+80%,https://trends.google.com/trends/explore?q=pilla+pickleball+glasses&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,183776f49b361021
-relatedQueries,pickleball,US,,,,70,,rising,8,honcho pickleball,+70%,https://trends.google.com/trends/explore?q=honcho+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,e72498f683b54632
-relatedQueries,pickleball,US,,,,70,,rising,9,pickleball den,+70%,https://trends.google.com/trends/explore?q=pickleball+den&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,5e53951242ab49b9
-relatedQueries,pickleball,US,,,,60,,rising,10,rpm pickleball,+60%,https://trends.google.com/trends/explore?q=rpm+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,0badd8d28de10178
-relatedQueries,pickleball,US,,,,60,,rising,11,rpm pickleball paddle,+60%,https://trends.google.com/trends/explore?q=rpm+pickleball+paddle&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,ac52656e96d6927c
-relatedQueries,pickleball,US,,,,50,,rising,12,friday pickleball paddles,+50%,https://trends.google.com/trends/explore?q=friday+pickleball+paddles&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,5fa7b0e7f73007c9
-relatedQueries,pickleball,US,,,,50,,rising,13,11six24 pickleball,+50%,https://trends.google.com/trends/explore?q=11six24+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,7412e2384f8119d1
-relatedQueries,pickleball,US,,,,50,,rising,14,friday pickleball,+50%,https://trends.google.com/trends/explore?q=friday+pickleball&date=today+3-m&geo=US,2026-12-11T12:31:57.102Z,052322cea88cab18
-interestOverTime,coffee,US,today 3-m,2026-09-11T00:00:00.000Z,"Sep 11, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,5290c2e696f80346
-interestOverTime,coffee,US,today 3-m,2026-09-12T00:00:00.000Z,"Sep 12, 2026",84,false,,,,,,2026-12-11T12:31:52.720Z,29a2bcbaee1ed181
-interestOverTime,coffee,US,today 3-m,2026-09-13T00:00:00.000Z,"Sep 13, 2026",92,false,,,,,,2026-12-11T12:31:52.720Z,4aaf44a78a349627
-interestOverTime,coffee,US,today 3-m,2026-09-14T00:00:00.000Z,"Sep 14, 2026",79,false,,,,,,2026-12-11T12:31:52.720Z,404aa58869d8da87
-interestOverTime,coffee,US,today 3-m,2026-09-15T00:00:00.000Z,"Sep 15, 2026",73,false,,,,,,2026-12-11T12:31:52.720Z,c8856ca9f32df947
-interestOverTime,coffee,US,today 3-m,2026-09-16T00:00:00.000Z,"Sep 16, 2026",73,false,,,,,,2026-12-11T12:31:52.720Z,6afc8a3c9635da46
-interestOverTime,coffee,US,today 3-m,2026-09-17T00:00:00.000Z,"Sep 17, 2026",78,false,,,,,,2026-12-11T12:31:52.720Z,a505337e35fefcb9
-interestOverTime,coffee,US,today 3-m,2026-09-18T00:00:00.000Z,"Sep 18, 2026",78,false,,,,,,2026-12-11T12:31:52.720Z,a5077a7d10d6f16e
-interestOverTime,coffee,US,today 3-m,2026-09-19T00:00:00.000Z,"Sep 19, 2026",86,false,,,,,,2026-12-11T12:31:52.720Z,7afa16f09466bb7f
-interestOverTime,coffee,US,today 3-m,2026-09-20T00:00:00.000Z,"Sep 20, 2026",99,false,,,,,,2026-12-11T12:31:52.720Z,324daf2d51215b44
-interestOverTime,coffee,US,today 3-m,2026-09-21T00:00:00.000Z,"Sep 21, 2026",71,false,,,,,,2026-12-11T12:31:52.720Z,6f0bc79fcb286b97
-interestOverTime,coffee,US,today 3-m,2026-09-22T00:00:00.000Z,"Sep 22, 2026",74,false,,,,,,2026-12-11T12:31:52.720Z,6d008e2a9e6f82fb
-interestOverTime,coffee,US,today 3-m,2026-09-23T00:00:00.000Z,"Sep 23, 2026",84,false,,,,,,2026-12-11T12:31:52.720Z,9d9cfa894a2ba37b
-interestOverTime,coffee,US,today 3-m,2026-09-24T00:00:00.000Z,"Sep 24, 2026",78,false,,,,,,2026-12-11T12:31:52.720Z,01845f7afeffefcb
-interestOverTime,coffee,US,today 3-m,2026-09-25T00:00:00.000Z,"Sep 25, 2026",84,false,,,,,,2026-12-11T12:31:52.720Z,9c7e72ceeabd99ed
-interestOverTime,coffee,US,today 3-m,2026-09-26T00:00:00.000Z,"Sep 26, 2026",93,false,,,,,,2026-12-11T12:31:52.720Z,01e8db41fcca975e
-interestOverTime,coffee,US,today 3-m,2026-09-27T00:00:00.000Z,"Sep 27, 2026",88,false,,,,,,2026-12-11T12:31:52.720Z,5e59f95d5e56c234
-interestOverTime,coffee,US,today 3-m,2026-09-28T00:00:00.000Z,"Sep 28, 2026",74,false,,,,,,2026-12-11T12:31:52.720Z,adc5894c37e791b3
-interestOverTime,coffee,US,today 3-m,2026-09-29T00:00:00.000Z,"Sep 29, 2026",99,false,,,,,,2026-12-11T12:31:52.720Z,58227bbc3e4883f9
-interestOverTime,coffee,US,today 3-m,2026-09-30T00:00:00.000Z,"Sep 30, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,4d248c2d475bf90a
-interestOverTime,coffee,US,today 3-m,2026-10-01T00:00:00.000Z,"Oct 1, 2026",73,false,,,,,,2026-12-11T12:31:52.720Z,e93a58737fc7599b
-interestOverTime,coffee,US,today 3-m,2026-10-02T00:00:00.000Z,"Oct 2, 2026",73,false,,,,,,2026-12-11T12:31:52.720Z,75e59c09b35d1dc2
-interestOverTime,coffee,US,today 3-m,2026-10-03T00:00:00.000Z,"Oct 3, 2026",90,false,,,,,,2026-12-11T12:31:52.720Z,b409a9ac17b626e2
-interestOverTime,coffee,US,today 3-m,2026-10-04T00:00:00.000Z,"Oct 4, 2026",87,false,,,,,,2026-12-11T12:31:52.720Z,b4711af83463c82d
-interestOverTime,coffee,US,today 3-m,2026-10-05T00:00:00.000Z,"Oct 5, 2026",75,false,,,,,,2026-12-11T12:31:52.720Z,1aa6c053e1b58155
-interestOverTime,coffee,US,today 3-m,2026-10-06T00:00:00.000Z,"Oct 6, 2026",74,false,,,,,,2026-12-11T12:31:52.720Z,b7d4f29c0a357df9
-interestOverTime,coffee,US,today 3-m,2026-10-07T00:00:00.000Z,"Oct 7, 2026",75,false,,,,,,2026-12-11T12:31:52.720Z,e6c3417a524b2f40
-interestOverTime,coffee,US,today 3-m,2026-10-08T00:00:00.000Z,"Oct 8, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,57e7d4606b7e8e0e
-interestOverTime,coffee,US,today 3-m,2026-10-09T00:00:00.000Z,"Oct 9, 2026",78,false,,,,,,2026-12-11T12:31:52.720Z,56a2e04ad28761d7
-interestOverTime,coffee,US,today 3-m,2026-10-10T00:00:00.000Z,"Oct 10, 2026",100,false,,,,,,2026-12-11T12:31:52.720Z,73dce268aa85f923
-interestOverTime,coffee,US,today 3-m,2026-10-11T00:00:00.000Z,"Oct 11, 2026",93,false,,,,,,2026-12-11T12:31:52.720Z,5e3dc2df938ab96c
-interestOverTime,coffee,US,today 3-m,2026-10-12T00:00:00.000Z,"Oct 12, 2026",76,false,,,,,,2026-12-11T12:31:52.720Z,a134029d8246a933
-interestOverTime,coffee,US,today 3-m,2026-10-13T00:00:00.000Z,"Oct 13, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,c84ddfb40e800f90
-interestOverTime,coffee,US,today 3-m,2026-10-14T00:00:00.000Z,"Oct 14, 2026",70,false,,,,,,2026-12-11T12:31:52.720Z,46db78aaa258185a
-interestOverTime,coffee,US,today 3-m,2026-10-15T00:00:00.000Z,"Oct 15, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,98db79c4b8d3e5ea
-interestOverTime,coffee,US,today 3-m,2026-10-16T00:00:00.000Z,"Oct 16, 2026",70,false,,,,,,2026-12-11T12:31:52.720Z,64020f8c8aca476c
-interestOverTime,coffee,US,today 3-m,2026-10-17T00:00:00.000Z,"Oct 17, 2026",91,false,,,,,,2026-12-11T12:31:52.720Z,5e1c952249e1f3ed
-interestOverTime,coffee,US,today 3-m,2026-10-18T00:00:00.000Z,"Oct 18, 2026",86,false,,,,,,2026-12-11T12:31:52.720Z,70d6849703201516
-interestOverTime,coffee,US,today 3-m,2026-10-19T00:00:00.000Z,"Oct 19, 2026",69,false,,,,,,2026-12-11T12:31:52.720Z,522cba810708acec
-interestOverTime,coffee,US,today 3-m,2026-10-20T00:00:00.000Z,"Oct 20, 2026",68,false,,,,,,2026-12-11T12:31:52.720Z,44583eee35810ca6
-interestOverTime,coffee,US,today 3-m,2026-10-21T00:00:00.000Z,"Oct 21, 2026",71,false,,,,,,2026-12-11T12:31:52.720Z,84ce91a06268f4d6
-interestOverTime,coffee,US,today 3-m,2026-10-22T00:00:00.000Z,"Oct 22, 2026",69,false,,,,,,2026-12-11T12:31:52.720Z,92b52ecc7f7d9631
-interestOverTime,coffee,US,today 3-m,2026-10-23T00:00:00.000Z,"Oct 23, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,c85fb7e8092d8644
-interestOverTime,coffee,US,today 3-m,2026-10-24T00:00:00.000Z,"Oct 24, 2026",86,false,,,,,,2026-12-11T12:31:52.720Z,d505feb8782dd337
-interestOverTime,coffee,US,today 3-m,2026-10-25T00:00:00.000Z,"Oct 25, 2026",97,false,,,,,,2026-12-11T12:31:52.720Z,5030c57be5f6f19a
-interestOverTime,coffee,US,today 3-m,2026-10-26T00:00:00.000Z,"Oct 26, 2026",66,false,,,,,,2026-12-11T12:31:52.720Z,2bebcf5197aadaca
-interestOverTime,coffee,US,today 3-m,2026-10-27T00:00:00.000Z,"Oct 27, 2026",64,false,,,,,,2026-12-11T12:31:52.720Z,ddb8366b15ea29a0
-interestOverTime,coffee,US,today 3-m,2026-10-28T00:00:00.000Z,"Oct 28, 2026",64,false,,,,,,2026-12-11T12:31:52.720Z,f3275a3e820b1a23
-interestOverTime,coffee,US,today 3-m,2026-10-29T00:00:00.000Z,"Oct 29, 2026",66,false,,,,,,2026-12-11T12:31:52.720Z,5c9e53c5b85f6505
-interestOverTime,coffee,US,today 3-m,2026-10-30T00:00:00.000Z,"Oct 30, 2026",66,false,,,,,,2026-12-11T12:31:52.720Z,499e6eec26407a4d
-interestOverTime,coffee,US,today 3-m,2026-10-31T00:00:00.000Z,"Oct 31, 2026",80,false,,,,,,2026-12-11T12:31:52.720Z,50b5f4ac6f323097
-interestOverTime,coffee,US,today 3-m,2026-11-01T00:00:00.000Z,"Nov 1, 2026",88,false,,,,,,2026-12-11T12:31:52.720Z,976097fdb9a8f609
-interestOverTime,coffee,US,today 3-m,2026-11-02T00:00:00.000Z,"Nov 2, 2026",67,false,,,,,,2026-12-11T12:31:52.720Z,f8c3350ad14851d2
-interestOverTime,coffee,US,today 3-m,2026-11-03T00:00:00.000Z,"Nov 3, 2026",62,false,,,,,,2026-12-11T12:31:52.720Z,6e727d4dbf69d31d
-interestOverTime,coffee,US,today 3-m,2026-11-04T00:00:00.000Z,"Nov 4, 2026",56,false,,,,,,2026-12-11T12:31:52.720Z,a6249e909da7a1bc
-interestOverTime,coffee,US,today 3-m,2026-11-05T00:00:00.000Z,"Nov 5, 2026",66,false,,,,,,2026-12-11T12:31:52.720Z,7c825aca1650591c
-interestOverTime,coffee,US,today 3-m,2026-11-06T00:00:00.000Z,"Nov 6, 2026",68,false,,,,,,2026-12-11T12:31:52.720Z,15ce5f46e662757b
-interestOverTime,coffee,US,today 3-m,2026-11-07T00:00:00.000Z,"Nov 7, 2026",89,false,,,,,,2026-12-11T12:31:52.720Z,7a93db9aeee68ec8
-interestOverTime,coffee,US,today 3-m,2026-11-08T00:00:00.000Z,"Nov 8, 2026",95,false,,,,,,2026-12-11T12:31:52.720Z,0752b11a90b5dc2a
-interestOverTime,coffee,US,today 3-m,2026-11-09T00:00:00.000Z,"Nov 9, 2026",70,false,,,,,,2026-12-11T12:31:52.720Z,509b5a63da3e898c
-interestOverTime,coffee,US,today 3-m,2026-11-10T00:00:00.000Z,"Nov 10, 2026",68,false,,,,,,2026-12-11T12:31:52.720Z,d267d397405fcf06
-interestOverTime,coffee,US,today 3-m,2026-11-11T00:00:00.000Z,"Nov 11, 2026",77,false,,,,,,2026-12-11T12:31:52.720Z,d230bb99d4820100
-interestOverTime,coffee,US,today 3-m,2026-11-12T00:00:00.000Z,"Nov 12, 2026",65,false,,,,,,2026-12-11T12:31:52.720Z,37f547f57d6db59e
-interestOverTime,coffee,US,today 3-m,2026-11-13T00:00:00.000Z,"Nov 13, 2026",69,false,,,,,,2026-12-11T12:31:52.720Z,878dddc8b6578247
-interestOverTime,coffee,US,today 3-m,2026-11-14T00:00:00.000Z,"Nov 14, 2026",89,false,,,,,,2026-12-11T12:31:52.720Z,d05ea58f1e870389
-interestOverTime,coffee,US,today 3-m,2026-11-15T00:00:00.000Z,"Nov 15, 2026",91,false,,,,,,2026-12-11T12:31:52.720Z,7a6464e36330759f
-interestOverTime,coffee,US,today 3-m,2026-11-16T00:00:00.000Z,"Nov 16, 2026",70,false,,,,,,2026-12-11T12:31:52.720Z,ca0f105510fdf486
-interestOverTime,coffee,US,today 3-m,2026-11-17T00:00:00.000Z,"Nov 17, 2026",68,false,,,,,,2026-12-11T12:31:52.720Z,51c2584df449aca4
-interestOverTime,coffee,US,today 3-m,2026-11-18T00:00:00.000Z,"Nov 18, 2026",69,false,,,,,,2026-12-11T12:31:52.720Z,42f7036860ffd447
-interestOverTime,coffee,US,today 3-m,2026-11-19T00:00:00.000Z,"Nov 19, 2026",69,false,,,,,,2026-12-11T12:31:52.720Z,d1d981adc52ea1ed
-interestOverTime,coffee,US,today 3-m,2026-11-20T00:00:00.000Z,"Nov 20, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,a3b2ab02e418f138
-interestOverTime,coffee,US,today 3-m,2026-11-21T00:00:00.000Z,"Nov 21, 2026",89,false,,,,,,2026-12-11T12:31:52.720Z,96edc3f9a37fdae4
-interestOverTime,coffee,US,today 3-m,2026-11-22T00:00:00.000Z,"Nov 22, 2026",91,false,,,,,,2026-12-11T12:31:52.720Z,c8166a43a28c452f
-interestOverTime,coffee,US,today 3-m,2026-11-23T00:00:00.000Z,"Nov 23, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,2a99734a7b36e0f0
-interestOverTime,coffee,US,today 3-m,2026-11-24T00:00:00.000Z,"Nov 24, 2026",77,false,,,,,,2026-12-11T12:31:52.720Z,f5cd1043329e45ee
-interestOverTime,coffee,US,today 3-m,2026-11-25T00:00:00.000Z,"Nov 25, 2026",77,false,,,,,,2026-12-11T12:31:52.720Z,1eacf6b9c7ad304c
-interestOverTime,coffee,US,today 3-m,2026-11-26T00:00:00.000Z,"Nov 26, 2026",90,false,,,,,,2026-12-11T12:31:52.720Z,c96627324ab5d970
-interestOverTime,coffee,US,today 3-m,2026-11-27T00:00:00.000Z,"Nov 27, 2026",96,false,,,,,,2026-12-11T12:31:52.720Z,1c2899ffc5c5defc
-interestOverTime,coffee,US,today 3-m,2026-11-28T00:00:00.000Z,"Nov 28, 2026",95,false,,,,,,2026-12-11T12:31:52.720Z,fff4bd178726fd83
-interestOverTime,coffee,US,today 3-m,2026-11-29T00:00:00.000Z,"Nov 29, 2026",91,false,,,,,,2026-12-11T12:31:52.720Z,2fea680e3ae675fd
-interestOverTime,coffee,US,today 3-m,2026-11-30T00:00:00.000Z,"Nov 30, 2026",77,false,,,,,,2026-12-11T12:31:52.720Z,c23f7019888ded0c
-interestOverTime,coffee,US,today 3-m,2026-12-01T00:00:00.000Z,"Dec 1, 2026",73,false,,,,,,2026-12-11T12:31:52.720Z,5ffd867473db6bd5
-interestOverTime,coffee,US,today 3-m,2026-12-02T00:00:00.000Z,"Dec 2, 2026",76,false,,,,,,2026-12-11T12:31:52.720Z,84c59c81fa475795
-interestOverTime,coffee,US,today 3-m,2026-12-03T00:00:00.000Z,"Dec 3, 2026",75,false,,,,,,2026-12-11T12:31:52.720Z,bf8bfd5c00c4a31a
-interestOverTime,coffee,US,today 3-m,2026-12-04T00:00:00.000Z,"Dec 4, 2026",76,false,,,,,,2026-12-11T12:31:52.720Z,8c7708fa0aedfad4
-interestOverTime,coffee,US,today 3-m,2026-12-05T00:00:00.000Z,"Dec 5, 2026",98,false,,,,,,2026-12-11T12:31:52.720Z,e69a1fcf5cac5eda
-interestOverTime,coffee,US,today 3-m,2026-12-06T00:00:00.000Z,"Dec 6, 2026",97,false,,,,,,2026-12-11T12:31:52.720Z,86d867df480e0184
-interestOverTime,coffee,US,today 3-m,2026-12-07T00:00:00.000Z,"Dec 7, 2026",71,false,,,,,,2026-12-11T12:31:52.720Z,2ac7fba5f5f932f4
-interestOverTime,coffee,US,today 3-m,2026-12-08T00:00:00.000Z,"Dec 8, 2026",84,false,,,,,,2026-12-11T12:31:52.720Z,0c41033cf2e26f25
-interestOverTime,coffee,US,today 3-m,2026-12-09T00:00:00.000Z,"Dec 9, 2026",76,false,,,,,,2026-12-11T12:31:52.720Z,44ed5293eacb5a83
-interestOverTime,coffee,US,today 3-m,2026-12-10T00:00:00.000Z,"Dec 10, 2026",72,false,,,,,,2026-12-11T12:31:52.720Z,e369cfd27fce6ff9
-interestOverTime,coffee,US,today 3-m,2026-12-11T00:00:00.000Z,"Dec 11, 2026",66,true,,,,,,2026-12-11T12:31:52.720Z,972af60ef1ba812f
-relatedQueries,coffee,US,,,,100,,top,0,coffee near me,100,https://trends.google.com/trends/explore?q=coffee+near+me&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,0f0ffd6fbc473500
-relatedQueries,coffee,US,,,,89,,top,1,coffee shop,89,https://trends.google.com/trends/explore?q=coffee+shop&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,172b002ab25dde86
-relatedQueries,coffee,US,,,,84,,top,2,coffee maker,84,https://trends.google.com/trends/explore?q=coffee+maker&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,c3ba73b1d2727f48
-relatedQueries,coffee,US,,,,71,,top,3,coffee shops,71,https://trends.google.com/trends/explore?q=coffee+shops&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,3626d455a99988ab
-relatedQueries,coffee,US,,,,58,,top,4,coffee table,58,https://trends.google.com/trends/explore?q=coffee+table&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,8dd500db1ade030f
-relatedQueries,coffee,US,,,,38,,top,5,starbucks coffee,38,https://trends.google.com/trends/explore?q=starbucks+coffee&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,f98aadce89f41e0f
-relatedQueries,coffee,US,,,,37,,top,6,coffee machine,37,https://trends.google.com/trends/explore?q=coffee+machine&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,0b3ac881b22f6760
-relatedQueries,coffee,US,,,,24,,top,7,coffee grinder,24,https://trends.google.com/trends/explore?q=coffee+grinder&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,a43f7f529ca37717
-relatedQueries,coffee,US,,,,24,,top,8,coffee beans,24,https://trends.google.com/trends/explore?q=coffee+beans&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,41d437ce98da7be5
-relatedQueries,coffee,US,,,,22,,top,9,coffee mug,22,https://trends.google.com/trends/explore?q=coffee+mug&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,cbe623eb7d9d35e3
-relatedQueries,coffee,US,,,,21,,top,10,coffee shops near me,21,https://trends.google.com/trends/explore?q=coffee+shops+near+me&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,2506124ebc074b01
-relatedQueries,coffee,US,,,,21,,top,11,coffee cups,21,https://trends.google.com/trends/explore?q=coffee+cups&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,2128c0660d380ce9
-relatedQueries,coffee,US,,,,21,,top,12,coffee bean,21,https://trends.google.com/trends/explore?q=coffee+bean&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,492875d3cd960a1e
-relatedQueries,coffee,US,,,,21,,top,13,coffee creamer,21,https://trends.google.com/trends/explore?q=coffee+creamer&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,e739467cafd8f8d7
-relatedQueries,coffee,US,,,,20,,top,14,coffee bar,20,https://trends.google.com/trends/explore?q=coffee+bar&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,a93c1c8f38199991
-relatedQueries,coffee,US,,,,18,,top,15,coffee pot,18,https://trends.google.com/trends/explore?q=coffee+pot&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,b7a3601b6a89482b
-relatedQueries,coffee,US,,,,18,,top,16,best coffee maker,18,https://trends.google.com/trends/explore?q=best+coffee+maker&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,cba0e7a7c1e74e2a
-relatedQueries,coffee,US,,,,18,,top,17,coffee shops nearby,18,https://trends.google.com/trends/explore?q=coffee+shops+nearby&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,7e26ef593680b40f
-relatedQueries,coffee,US,,,,17,,top,18,keurig,17,https://trends.google.com/trends/explore?q=keurig&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,94a8c644301ffe44
-relatedQueries,coffee,US,,,,15,,top,19,coffee cake,15,https://trends.google.com/trends/explore?q=coffee+cake&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,00ce323b8eea01f9
-relatedQueries,coffee,US,,,,14,,top,20,instant coffee,14,https://trends.google.com/trends/explore?q=instant+coffee&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,8a91ee1c6d4ebaf2
-relatedQueries,coffee,US,,,,12,,top,21,mushroom coffee,12,https://trends.google.com/trends/explore?q=mushroom+coffee&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,93b3161d87fb32c5
-relatedQueries,coffee,US,,,,11,,top,22,ryze coffee,11,https://trends.google.com/trends/explore?q=ryze+coffee&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,e2069b84f06200ab
-relatedQueries,coffee,US,,,,11,,top,23,coffee shop near me,11,https://trends.google.com/trends/explore?q=coffee+shop+near+me&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,56445e555fa0ca2d
-relatedQueries,coffee,US,,,,11,,top,24,coffee syrup,11,https://trends.google.com/trends/explore?q=coffee+syrup&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,2dbb74509e29d2ec
-relatedQueries,coffee,US,,,,5250,,rising,0,caraway coffee maker,Breakout,https://trends.google.com/trends/explore?q=caraway+coffee+maker&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,96aef21aa3905ef7
-relatedQueries,coffee,US,,,,4150,,rising,1,best pizza recipe,"+4,150%",https://trends.google.com/trends/explore?q=best+pizza+recipe&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,a73dc59a31a21071
-relatedQueries,coffee,US,,,,3550,,rising,2,types of coffee coffeedeets.com,"+3,550%",https://trends.google.com/trends/explore?q=types+of+coffee+coffeedeets.com&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,69f2994777359e7e
-relatedQueries,coffee,US,,,,2950,,rising,3,best hiking boots,"+2,950%",https://trends.google.com/trends/explore?q=best+hiking+boots&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,b1886cf1d9a09f24
-relatedQueries,coffee,US,,,,2650,,rising,4,coffee break gta 6,"+2,650%",https://trends.google.com/trends/explore?q=coffee+break+gta+6&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,17e192fd7e45dd2c
-relatedQueries,coffee,US,,,,2550,,rising,5,best travel backpack,"+2,550%",https://trends.google.com/trends/explore?q=best+travel+backpack&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,0ff52bf29be19d11
-relatedQueries,coffee,US,,,,2350,,rising,6,coffee shops open on thanksgiving,"+2,350%",https://trends.google.com/trends/explore?q=coffee+shops+open+on+thanksgiving&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,1cf14a267f7fa696
-relatedQueries,coffee,US,,,,1500,,rising,7,tasa coffee roasters,"+1,500%",https://trends.google.com/trends/explore?q=tasa+coffee+roasters&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,c505744ef072a4de
-relatedQueries,coffee,US,,,,1500,,rising,8,best budget phone,"+1,500%",https://trends.google.com/trends/explore?q=best+budget+phone&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,76ac32b10ab66e8e
-relatedQueries,coffee,US,,,,1000,,rising,9,best office chair,"+1,000%",https://trends.google.com/trends/explore?q=best+office+chair&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,7c2846c42fb6e217
-relatedQueries,coffee,US,,,,500,,rising,10,kazumi coffee maker,+500%,https://trends.google.com/trends/explore?q=kazumi+coffee+maker&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,ffeb852027d54274
-relatedQueries,coffee,US,,,,450,,rising,11,best running shoes,+450%,https://trends.google.com/trends/explore?q=best+running+shoes&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,b95e2ec95d48c383
-relatedQueries,coffee,US,,,,400,,rising,12,coffee deets,+400%,https://trends.google.com/trends/explore?q=coffee+deets&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,c5cf6d132fd5911b
-relatedQueries,coffee,US,,,,250,,rising,13,coffee deets .com,+250%,https://trends.google.com/trends/explore?q=coffee+deets+.com&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,d99cc25485df3925
-relatedQueries,coffee,US,,,,250,,rising,14,pecan coffee cake,+250%,https://trends.google.com/trends/explore?q=pecan+coffee+cake&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,59251c2e7fac0163
-relatedQueries,coffee,US,,,,250,,rising,15,tasa coffee,+250%,https://trends.google.com/trends/explore?q=tasa+coffee&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,cddb0649ac9f0c03
-relatedQueries,coffee,US,,,,190,,rising,16,best coffee maker,+190%,https://trends.google.com/trends/explore?q=best+coffee+maker&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,55c39acbefa53a5a
-relatedQueries,coffee,US,,,,140,,rising,17,plastic free coffee maker,+140%,https://trends.google.com/trends/explore?q=plastic+free+coffee+maker&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,274b9bde15c94a9f
-relatedQueries,coffee,US,,,,110,,rising,18,owala coffee cup,+110%,https://trends.google.com/trends/explore?q=owala+coffee+cup&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,53ccbb66ccdd5f4d
-relatedQueries,coffee,US,,,,100,,rising,19,dunkin free coffee code,+100%,https://trends.google.com/trends/explore?q=dunkin+free+coffee+code&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,bc5df44413ffb00a
-relatedQueries,coffee,US,,,,70,,rising,20,coffee gear coffeedeets.com,+70%,https://trends.google.com/trends/explore?q=coffee+gear+coffeedeets.com&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,77cd7aa72a274342
-relatedQueries,coffee,US,,,,60,,rising,21,yeti coffee mug,+60%,https://trends.google.com/trends/explore?q=yeti+coffee+mug&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,61e77932b3c1e18d
-relatedQueries,coffee,US,,,,60,,rising,22,ralphs coffee,+60%,https://trends.google.com/trends/explore?q=ralphs+coffee&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,bfe78224ccce3a97
-relatedQueries,coffee,US,,,,60,,rising,23,irish coffee recipe,+60%,https://trends.google.com/trends/explore?q=irish+coffee+recipe&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,b28c87ace582870c
-relatedQueries,coffee,US,,,,50,,rising,24,coffee mugs,+50%,https://trends.google.com/trends/explore?q=coffee+mugs&date=today+3-m&geo=US,2026-12-11T12:31:52.720Z,386fd55be6001332
+interestOverTime,matcha,US,today 3-m,2026-09-12T00:00:00.000Z,"Sep 12, 2026",100,false,,,,,,2026-12-12T00:31:46.360Z,576885e2a8a3c41c
+interestOverTime,matcha,US,today 3-m,2026-09-13T00:00:00.000Z,"Sep 13, 2026",87,false,,,,,,2026-12-12T00:31:46.360Z,7c5fafa3d561c874
+interestOverTime,matcha,US,today 3-m,2026-09-14T00:00:00.000Z,"Sep 14, 2026",76,false,,,,,,2026-12-12T00:31:46.360Z,f6b34f8a210116eb
+interestOverTime,matcha,US,today 3-m,2026-09-15T00:00:00.000Z,"Sep 15, 2026",75,false,,,,,,2026-12-12T00:31:46.360Z,37973434ce4eeeac
+interestOverTime,matcha,US,today 3-m,2026-09-16T00:00:00.000Z,"Sep 16, 2026",74,false,,,,,,2026-12-12T00:31:46.360Z,0c01f22f3cb803d1
+interestOverTime,matcha,US,today 3-m,2026-09-17T00:00:00.000Z,"Sep 17, 2026",87,false,,,,,,2026-12-12T00:31:46.360Z,4ea5f368f43655f2
+interestOverTime,matcha,US,today 3-m,2026-09-18T00:00:00.000Z,"Sep 18, 2026",84,false,,,,,,2026-12-12T00:31:46.360Z,0aa362a88c5df1fe
+interestOverTime,matcha,US,today 3-m,2026-09-19T00:00:00.000Z,"Sep 19, 2026",85,false,,,,,,2026-12-12T00:31:46.360Z,6dd38853d0f39e2b
+interestOverTime,matcha,US,today 3-m,2026-09-20T00:00:00.000Z,"Sep 20, 2026",93,false,,,,,,2026-12-12T00:31:46.360Z,d85af69785a595e4
+interestOverTime,matcha,US,today 3-m,2026-09-21T00:00:00.000Z,"Sep 21, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,3bcb8261ec58080b
+interestOverTime,matcha,US,today 3-m,2026-09-22T00:00:00.000Z,"Sep 22, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,582219244a0d01a0
+interestOverTime,matcha,US,today 3-m,2026-09-23T00:00:00.000Z,"Sep 23, 2026",74,false,,,,,,2026-12-12T00:31:46.360Z,20630cb66466fcd7
+interestOverTime,matcha,US,today 3-m,2026-09-24T00:00:00.000Z,"Sep 24, 2026",74,false,,,,,,2026-12-12T00:31:46.360Z,cbe27ffb70aabfe2
+interestOverTime,matcha,US,today 3-m,2026-09-25T00:00:00.000Z,"Sep 25, 2026",72,false,,,,,,2026-12-12T00:31:46.360Z,594a510235e3b4ce
+interestOverTime,matcha,US,today 3-m,2026-09-26T00:00:00.000Z,"Sep 26, 2026",87,false,,,,,,2026-12-12T00:31:46.360Z,58303da655106192
+interestOverTime,matcha,US,today 3-m,2026-09-27T00:00:00.000Z,"Sep 27, 2026",83,false,,,,,,2026-12-12T00:31:46.360Z,24be899d4fc3dbae
+interestOverTime,matcha,US,today 3-m,2026-09-28T00:00:00.000Z,"Sep 28, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,ebe9e3a1a5a29278
+interestOverTime,matcha,US,today 3-m,2026-09-29T00:00:00.000Z,"Sep 29, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,c936216ae6d111b9
+interestOverTime,matcha,US,today 3-m,2026-09-30T00:00:00.000Z,"Sep 30, 2026",68,false,,,,,,2026-12-12T00:31:46.360Z,100ca5c98c1b0be8
+interestOverTime,matcha,US,today 3-m,2026-10-01T00:00:00.000Z,"Oct 1, 2026",68,false,,,,,,2026-12-12T00:31:46.360Z,de5dae00de583a3f
+interestOverTime,matcha,US,today 3-m,2026-10-02T00:00:00.000Z,"Oct 2, 2026",72,false,,,,,,2026-12-12T00:31:46.360Z,938efae3d9c2a986
+interestOverTime,matcha,US,today 3-m,2026-10-03T00:00:00.000Z,"Oct 3, 2026",91,false,,,,,,2026-12-12T00:31:46.360Z,328d20919b53595e
+interestOverTime,matcha,US,today 3-m,2026-10-04T00:00:00.000Z,"Oct 4, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,cde47bc2496b1de8
+interestOverTime,matcha,US,today 3-m,2026-10-05T00:00:00.000Z,"Oct 5, 2026",72,false,,,,,,2026-12-12T00:31:46.360Z,e554ac51f90a4559
+interestOverTime,matcha,US,today 3-m,2026-10-06T00:00:00.000Z,"Oct 6, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,f28e17466cd89a75
+interestOverTime,matcha,US,today 3-m,2026-10-07T00:00:00.000Z,"Oct 7, 2026",71,false,,,,,,2026-12-12T00:31:46.360Z,a71532ef52b327e2
+interestOverTime,matcha,US,today 3-m,2026-10-08T00:00:00.000Z,"Oct 8, 2026",68,false,,,,,,2026-12-12T00:31:46.360Z,29168cb2f55cf326
+interestOverTime,matcha,US,today 3-m,2026-10-09T00:00:00.000Z,"Oct 9, 2026",73,false,,,,,,2026-12-12T00:31:46.360Z,186d8e6a8b598e60
+interestOverTime,matcha,US,today 3-m,2026-10-10T00:00:00.000Z,"Oct 10, 2026",89,false,,,,,,2026-12-12T00:31:46.360Z,3ebff62b00cb1c05
+interestOverTime,matcha,US,today 3-m,2026-10-11T00:00:00.000Z,"Oct 11, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,b69db4659bc014a7
+interestOverTime,matcha,US,today 3-m,2026-10-12T00:00:00.000Z,"Oct 12, 2026",88,false,,,,,,2026-12-12T00:31:46.360Z,a35e0ae73bb0e384
+interestOverTime,matcha,US,today 3-m,2026-10-13T00:00:00.000Z,"Oct 13, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,67ea4c3659062682
+interestOverTime,matcha,US,today 3-m,2026-10-14T00:00:00.000Z,"Oct 14, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,7a9ef7805456ce50
+interestOverTime,matcha,US,today 3-m,2026-10-15T00:00:00.000Z,"Oct 15, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,c1cf482098c1db14
+interestOverTime,matcha,US,today 3-m,2026-10-16T00:00:00.000Z,"Oct 16, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,08d8d726943c3a91
+interestOverTime,matcha,US,today 3-m,2026-10-17T00:00:00.000Z,"Oct 17, 2026",81,false,,,,,,2026-12-12T00:31:46.360Z,5018702d33db6837
+interestOverTime,matcha,US,today 3-m,2026-10-18T00:00:00.000Z,"Oct 18, 2026",87,false,,,,,,2026-12-12T00:31:46.360Z,d5de7e9b5923d6d9
+interestOverTime,matcha,US,today 3-m,2026-10-19T00:00:00.000Z,"Oct 19, 2026",65,false,,,,,,2026-12-12T00:31:46.360Z,5d56548892625a35
+interestOverTime,matcha,US,today 3-m,2026-10-20T00:00:00.000Z,"Oct 20, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,ebb7c6b67e758223
+interestOverTime,matcha,US,today 3-m,2026-10-21T00:00:00.000Z,"Oct 21, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,2f91a3c871d7ff28
+interestOverTime,matcha,US,today 3-m,2026-10-22T00:00:00.000Z,"Oct 22, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,a86addef9e2972bb
+interestOverTime,matcha,US,today 3-m,2026-10-23T00:00:00.000Z,"Oct 23, 2026",75,false,,,,,,2026-12-12T00:31:46.360Z,b53f0413860f42d9
+interestOverTime,matcha,US,today 3-m,2026-10-24T00:00:00.000Z,"Oct 24, 2026",82,false,,,,,,2026-12-12T00:31:46.360Z,9f1b82c152e57c37
+interestOverTime,matcha,US,today 3-m,2026-10-25T00:00:00.000Z,"Oct 25, 2026",81,false,,,,,,2026-12-12T00:31:46.360Z,27ac9c80bca3479e
+interestOverTime,matcha,US,today 3-m,2026-10-26T00:00:00.000Z,"Oct 26, 2026",63,false,,,,,,2026-12-12T00:31:46.360Z,440db8c71cb2d1ab
+interestOverTime,matcha,US,today 3-m,2026-10-27T00:00:00.000Z,"Oct 27, 2026",60,false,,,,,,2026-12-12T00:31:46.360Z,163a95730e45803d
+interestOverTime,matcha,US,today 3-m,2026-10-28T00:00:00.000Z,"Oct 28, 2026",60,false,,,,,,2026-12-12T00:31:46.360Z,59b6482293cbc058
+interestOverTime,matcha,US,today 3-m,2026-10-29T00:00:00.000Z,"Oct 29, 2026",60,false,,,,,,2026-12-12T00:31:46.360Z,bec957da5d9f433e
+interestOverTime,matcha,US,today 3-m,2026-10-30T00:00:00.000Z,"Oct 30, 2026",60,false,,,,,,2026-12-12T00:31:46.360Z,e489d90efdde419c
+interestOverTime,matcha,US,today 3-m,2026-10-31T00:00:00.000Z,"Oct 31, 2026",71,false,,,,,,2026-12-12T00:31:46.360Z,60358991d83a517d
+interestOverTime,matcha,US,today 3-m,2026-11-01T00:00:00.000Z,"Nov 1, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,87a6e13407dd22fb
+interestOverTime,matcha,US,today 3-m,2026-11-02T00:00:00.000Z,"Nov 2, 2026",60,false,,,,,,2026-12-12T00:31:46.360Z,3f9819e6dd834d0a
+interestOverTime,matcha,US,today 3-m,2026-11-03T00:00:00.000Z,"Nov 3, 2026",59,false,,,,,,2026-12-12T00:31:46.360Z,8f2046e4652d4d97
+interestOverTime,matcha,US,today 3-m,2026-11-04T00:00:00.000Z,"Nov 4, 2026",55,false,,,,,,2026-12-12T00:31:46.360Z,39713503e74c57bc
+interestOverTime,matcha,US,today 3-m,2026-11-05T00:00:00.000Z,"Nov 5, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,7fa01aa3aae41de8
+interestOverTime,matcha,US,today 3-m,2026-11-06T00:00:00.000Z,"Nov 6, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,1b7df4e21d95a6ff
+interestOverTime,matcha,US,today 3-m,2026-11-07T00:00:00.000Z,"Nov 7, 2026",84,false,,,,,,2026-12-12T00:31:46.360Z,a93556035c21031a
+interestOverTime,matcha,US,today 3-m,2026-11-08T00:00:00.000Z,"Nov 8, 2026",83,false,,,,,,2026-12-12T00:31:46.360Z,07baaf012c865798
+interestOverTime,matcha,US,today 3-m,2026-11-09T00:00:00.000Z,"Nov 9, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,3fe14ba06f93fbf4
+interestOverTime,matcha,US,today 3-m,2026-11-10T00:00:00.000Z,"Nov 10, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,72fef4b4eca7246f
+interestOverTime,matcha,US,today 3-m,2026-11-11T00:00:00.000Z,"Nov 11, 2026",76,false,,,,,,2026-12-12T00:31:46.360Z,3d0af37d2c7a34e2
+interestOverTime,matcha,US,today 3-m,2026-11-12T00:00:00.000Z,"Nov 12, 2026",67,false,,,,,,2026-12-12T00:31:46.360Z,2760dd882e632baf
+interestOverTime,matcha,US,today 3-m,2026-11-13T00:00:00.000Z,"Nov 13, 2026",65,false,,,,,,2026-12-12T00:31:46.360Z,4c8e95c77f9ab816
+interestOverTime,matcha,US,today 3-m,2026-11-14T00:00:00.000Z,"Nov 14, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,373e73513ac79713
+interestOverTime,matcha,US,today 3-m,2026-11-15T00:00:00.000Z,"Nov 15, 2026",84,false,,,,,,2026-12-12T00:31:46.360Z,5002533d2aa987eb
+interestOverTime,matcha,US,today 3-m,2026-11-16T00:00:00.000Z,"Nov 16, 2026",67,false,,,,,,2026-12-12T00:31:46.360Z,e826db74cd0ad722
+interestOverTime,matcha,US,today 3-m,2026-11-17T00:00:00.000Z,"Nov 17, 2026",71,false,,,,,,2026-12-12T00:31:46.360Z,e3b5516ff12149d1
+interestOverTime,matcha,US,today 3-m,2026-11-18T00:00:00.000Z,"Nov 18, 2026",65,false,,,,,,2026-12-12T00:31:46.360Z,9cb8cde3fe100ab5
+interestOverTime,matcha,US,today 3-m,2026-11-19T00:00:00.000Z,"Nov 19, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,6500e812969bee0a
+interestOverTime,matcha,US,today 3-m,2026-11-20T00:00:00.000Z,"Nov 20, 2026",71,false,,,,,,2026-12-12T00:31:46.360Z,391ef048dc217106
+interestOverTime,matcha,US,today 3-m,2026-11-21T00:00:00.000Z,"Nov 21, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,27efb61158204e20
+interestOverTime,matcha,US,today 3-m,2026-11-22T00:00:00.000Z,"Nov 22, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,a7bc1cff4404c5e2
+interestOverTime,matcha,US,today 3-m,2026-11-23T00:00:00.000Z,"Nov 23, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,309528f9a8c7651e
+interestOverTime,matcha,US,today 3-m,2026-11-24T00:00:00.000Z,"Nov 24, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,cbc19f0b46376fe6
+interestOverTime,matcha,US,today 3-m,2026-11-25T00:00:00.000Z,"Nov 25, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,671a9e691a687e40
+interestOverTime,matcha,US,today 3-m,2026-11-26T00:00:00.000Z,"Nov 26, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,131a3fe39c9d73d4
+interestOverTime,matcha,US,today 3-m,2026-11-27T00:00:00.000Z,"Nov 27, 2026",83,false,,,,,,2026-12-12T00:31:46.360Z,8b7305dc0f1e24de
+interestOverTime,matcha,US,today 3-m,2026-11-28T00:00:00.000Z,"Nov 28, 2026",85,false,,,,,,2026-12-12T00:31:46.360Z,afc285d5623c5f33
+interestOverTime,matcha,US,today 3-m,2026-11-29T00:00:00.000Z,"Nov 29, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,ddd13fcb746d12de
+interestOverTime,matcha,US,today 3-m,2026-11-30T00:00:00.000Z,"Nov 30, 2026",64,false,,,,,,2026-12-12T00:31:46.360Z,d18bf65fb34687ec
+interestOverTime,matcha,US,today 3-m,2026-12-01T00:00:00.000Z,"Dec 1, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,c608f72e305465a2
+interestOverTime,matcha,US,today 3-m,2026-12-02T00:00:00.000Z,"Dec 2, 2026",66,false,,,,,,2026-12-12T00:31:46.360Z,cad8f30ebd9f5266
+interestOverTime,matcha,US,today 3-m,2026-12-03T00:00:00.000Z,"Dec 3, 2026",69,false,,,,,,2026-12-12T00:31:46.360Z,0c889cb3231d75c0
+interestOverTime,matcha,US,today 3-m,2026-12-04T00:00:00.000Z,"Dec 4, 2026",71,false,,,,,,2026-12-12T00:31:46.360Z,5ed11af6148f4c46
+interestOverTime,matcha,US,today 3-m,2026-12-05T00:00:00.000Z,"Dec 5, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,518e6253076e9c3b
+interestOverTime,matcha,US,today 3-m,2026-12-06T00:00:00.000Z,"Dec 6, 2026",86,false,,,,,,2026-12-12T00:31:46.360Z,dbb4fd3e96b6522e
+interestOverTime,matcha,US,today 3-m,2026-12-07T00:00:00.000Z,"Dec 7, 2026",72,false,,,,,,2026-12-12T00:31:46.360Z,59b41ab5bc90c5d0
+interestOverTime,matcha,US,today 3-m,2026-12-08T00:00:00.000Z,"Dec 8, 2026",73,false,,,,,,2026-12-12T00:31:46.360Z,7465c8a46aa4f4ba
+interestOverTime,matcha,US,today 3-m,2026-12-09T00:00:00.000Z,"Dec 9, 2026",70,false,,,,,,2026-12-12T00:31:46.360Z,0855031552ba7c9b
+interestOverTime,matcha,US,today 3-m,2026-12-10T00:00:00.000Z,"Dec 10, 2026",74,false,,,,,,2026-12-12T00:31:46.360Z,af1c0f7245923e35
+interestOverTime,matcha,US,today 3-m,2026-12-11T00:00:00.000Z,"Dec 11, 2026",74,false,,,,,,2026-12-12T00:31:46.360Z,7c7043b35dfd83c1
+interestOverTime,matcha,US,today 3-m,2026-12-12T00:00:00.000Z,"Dec 12, 2026",65,true,,,,,,2026-12-12T00:31:46.360Z,ea54329a4b754339
+relatedQueries,matcha,US,,,,100,,top,0,matcha me,100,https://trends.google.com/trends/explore?q=matcha+me&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,8bbd0484a8adc9ea
+relatedQueries,matcha,US,,,,98,,top,1,matcha latte,98,https://trends.google.com/trends/explore?q=matcha+latte&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,502015e8212934f6
+relatedQueries,matcha,US,,,,88,,top,2,matcha near me,88,https://trends.google.com/trends/explore?q=matcha+near+me&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,95c93dd78180aba1
+relatedQueries,matcha,US,,,,78,,top,3,what is matcha,78,https://trends.google.com/trends/explore?q=what+is+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,73cc2e271d7418bc
+relatedQueries,matcha,US,,,,75,,top,4,matcha starbucks,75,https://trends.google.com/trends/explore?q=matcha+starbucks&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,4b2b391707fc4392
+relatedQueries,matcha,US,,,,74,,top,5,matcha tea,74,https://trends.google.com/trends/explore?q=matcha+tea&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,6ee690cc4c89f68c
+relatedQueries,matcha,US,,,,64,,top,6,matcha caffeine,64,https://trends.google.com/trends/explore?q=matcha+caffeine&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,65226afd0fd313ae
+relatedQueries,matcha,US,,,,64,,top,7,best matcha,64,https://trends.google.com/trends/explore?q=best+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,b13f84ac24e37a9a
+relatedQueries,matcha,US,,,,54,,top,8,matcha powder,54,https://trends.google.com/trends/explore?q=matcha+powder&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,66b91ef8222d5de9
+relatedQueries,matcha,US,,,,41,,top,9,matcha green,41,https://trends.google.com/trends/explore?q=matcha+green&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,bc6e7a918b4e0f30
+relatedQueries,matcha,US,,,,36,,top,10,matcha drink,36,https://trends.google.com/trends/explore?q=matcha+drink&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,246c9c27b97bcf5b
+relatedQueries,matcha,US,,,,34,,top,11,how to make matcha,34,https://trends.google.com/trends/explore?q=how+to+make+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,ba332a60ae8e6063
+relatedQueries,matcha,US,,,,28,,top,12,matcha green tea,28,https://trends.google.com/trends/explore?q=matcha+green+tea&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,742de0fb62b854ac
+relatedQueries,matcha,US,,,,26,,top,13,strawberry matcha,26,https://trends.google.com/trends/explore?q=strawberry+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,bcbbbd323fbd0bab
+relatedQueries,matcha,US,,,,25,,top,14,matcha recipe,25,https://trends.google.com/trends/explore?q=matcha+recipe&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,e9d13d0a34ec33e6
+relatedQueries,matcha,US,,,,25,,top,15,caffeine in matcha,25,https://trends.google.com/trends/explore?q=caffeine+in+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,d40d17046bd5be5c
+relatedQueries,matcha,US,,,,23,,top,16,does matcha have caffeine,23,https://trends.google.com/trends/explore?q=does+matcha+have+caffeine&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,9dcba6388b8bf739
+relatedQueries,matcha,US,,,,23,,top,17,matcha set,23,https://trends.google.com/trends/explore?q=matcha+set&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,08a3a99e4bfe6178
+relatedQueries,matcha,US,,,,20,,top,18,banana matcha,20,https://trends.google.com/trends/explore?q=banana+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,416598e7c0450503
+relatedQueries,matcha,US,,,,19,,top,19,is matcha tea,19,https://trends.google.com/trends/explore?q=is+matcha+tea&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,2b0645eca0fa68dd
+relatedQueries,matcha,US,,,,18,,top,20,what is a matcha,18,https://trends.google.com/trends/explore?q=what+is+a+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,f9557b362fb014bf
+relatedQueries,matcha,US,,,,16,,top,21,matcha benefits,16,https://trends.google.com/trends/explore?q=matcha+benefits&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,5596ad532ef45322
+relatedQueries,matcha,US,,,,15,,top,22,ceremonial matcha,15,https://trends.google.com/trends/explore?q=ceremonial+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,e1b910f6cec672c4
+relatedQueries,matcha,US,,,,14,,top,23,matcha whisk,14,https://trends.google.com/trends/explore?q=matcha+whisk&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,83f2de4c1f777290
+relatedQueries,matcha,US,,,,13,,top,24,how much caffeine in matcha,13,https://trends.google.com/trends/explore?q=how+much+caffeine+in+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,289aee1e4b3934e1
+relatedQueries,matcha,US,,,,2000,,rising,0,matcha advent calendar,"+2,000%",https://trends.google.com/trends/explore?q=matcha+advent+calendar&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,0e539115cf7e2289
+relatedQueries,matcha,US,,,,1600,,rising,1,sugar cookie matcha,"+1,600%",https://trends.google.com/trends/explore?q=sugar+cookie+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,7448bea09bf44442
+relatedQueries,matcha,US,,,,950,,rising,2,matcha baby shirt zara,+950%,https://trends.google.com/trends/explore?q=matcha+baby+shirt+zara&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,faeb99498037684c
+relatedQueries,matcha,US,,,,550,,rising,3,matcha sambas,+550%,https://trends.google.com/trends/explore?q=matcha+sambas&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,bac23fd6e4cc3ed3
+relatedQueries,matcha,US,,,,300,,rising,4,adidas samba matcha,+300%,https://trends.google.com/trends/explore?q=adidas+samba+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,4fc7bbccecbd8607
+relatedQueries,matcha,US,,,,300,,rising,5,cookie butter matcha,+300%,https://trends.google.com/trends/explore?q=cookie+butter+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,9acde56cd23f4a54
+relatedQueries,matcha,US,,,,170,,rising,6,rok matcha nyc,+170%,https://trends.google.com/trends/explore?q=rok+matcha+nyc&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,cde6b412a599f2fd
+relatedQueries,matcha,US,,,,110,,rising,7,yoshi matcha liqueur,+110%,https://trends.google.com/trends/explore?q=yoshi+matcha+liqueur&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,cd4bcee1cc591fe7
+relatedQueries,matcha,US,,,,100,,rising,8,starbucks banana bread matcha,+100%,https://trends.google.com/trends/explore?q=starbucks+banana+bread+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,c1c81e84dee4300c
+relatedQueries,matcha,US,,,,100,,rising,9,matcha mama,+100%,https://trends.google.com/trends/explore?q=matcha+mama&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,a47c980fd8f9b1e0
+relatedQueries,matcha,US,,,,90,,rising,10,matsu matcha,+90%,https://trends.google.com/trends/explore?q=matsu+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,83d6ab379ba264e5
+relatedQueries,matcha,US,,,,80,,rising,11,iced banana bread matcha,+80%,https://trends.google.com/trends/explore?q=iced+banana+bread+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,cc5b96521fe7a806
+relatedQueries,matcha,US,,,,80,,rising,12,banana bread matcha,+80%,https://trends.google.com/trends/explore?q=banana+bread+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,e00496c40ee1b90c
+relatedQueries,matcha,US,,,,70,,rising,13,rockys matcha,+70%,https://trends.google.com/trends/explore?q=rockys+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,3c526b76ad541bf1
+relatedQueries,matcha,US,,,,70,,rising,14,buji matcha,+70%,https://trends.google.com/trends/explore?q=buji+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,9380eb083b001b09
+relatedQueries,matcha,US,,,,60,,rising,15,matcha making kit,+60%,https://trends.google.com/trends/explore?q=matcha+making+kit&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,7bc0c3f4b1bd72f6
+relatedQueries,matcha,US,,,,60,,rising,16,salsa matcha,+60%,https://trends.google.com/trends/explore?q=salsa+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,3512d4b7b232bb58
+relatedQueries,matcha,US,,,,50,,rising,17,rocky matcha,+50%,https://trends.google.com/trends/explore?q=rocky+matcha&date=today+3-m&geo=US,2026-12-12T00:31:46.360Z,aa2b1e8266b53c7a
+interestOverTime,coffee,US,today 3-m,2026-09-12T00:00:00.000Z,"Sep 12, 2026",85,false,,,,,,2026-12-12T00:31:46.359Z,29a2bcbaee1ed181
+interestOverTime,coffee,US,today 3-m,2026-09-13T00:00:00.000Z,"Sep 13, 2026",93,false,,,,,,2026-12-12T00:31:46.359Z,4aaf44a78a349627
+interestOverTime,coffee,US,today 3-m,2026-09-14T00:00:00.000Z,"Sep 14, 2026",79,false,,,,,,2026-12-12T00:31:46.359Z,404aa58869d8da87
+interestOverTime,coffee,US,today 3-m,2026-09-15T00:00:00.000Z,"Sep 15, 2026",72,false,,,,,,2026-12-12T00:31:46.359Z,c8856ca9f32df947
+interestOverTime,coffee,US,today 3-m,2026-09-16T00:00:00.000Z,"Sep 16, 2026",72,false,,,,,,2026-12-12T00:31:46.359Z,6afc8a3c9635da46
+interestOverTime,coffee,US,today 3-m,2026-09-17T00:00:00.000Z,"Sep 17, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,a505337e35fefcb9
+interestOverTime,coffee,US,today 3-m,2026-09-18T00:00:00.000Z,"Sep 18, 2026",78,false,,,,,,2026-12-12T00:31:46.359Z,a5077a7d10d6f16e
+interestOverTime,coffee,US,today 3-m,2026-09-19T00:00:00.000Z,"Sep 19, 2026",86,false,,,,,,2026-12-12T00:31:46.359Z,7afa16f09466bb7f
+interestOverTime,coffee,US,today 3-m,2026-09-20T00:00:00.000Z,"Sep 20, 2026",99,false,,,,,,2026-12-12T00:31:46.359Z,324daf2d51215b44
+interestOverTime,coffee,US,today 3-m,2026-09-21T00:00:00.000Z,"Sep 21, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,6f0bc79fcb286b97
+interestOverTime,coffee,US,today 3-m,2026-09-22T00:00:00.000Z,"Sep 22, 2026",74,false,,,,,,2026-12-12T00:31:46.359Z,6d008e2a9e6f82fb
+interestOverTime,coffee,US,today 3-m,2026-09-23T00:00:00.000Z,"Sep 23, 2026",85,false,,,,,,2026-12-12T00:31:46.359Z,9d9cfa894a2ba37b
+interestOverTime,coffee,US,today 3-m,2026-09-24T00:00:00.000Z,"Sep 24, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,01845f7afeffefcb
+interestOverTime,coffee,US,today 3-m,2026-09-25T00:00:00.000Z,"Sep 25, 2026",84,false,,,,,,2026-12-12T00:31:46.359Z,9c7e72ceeabd99ed
+interestOverTime,coffee,US,today 3-m,2026-09-26T00:00:00.000Z,"Sep 26, 2026",93,false,,,,,,2026-12-12T00:31:46.359Z,01e8db41fcca975e
+interestOverTime,coffee,US,today 3-m,2026-09-27T00:00:00.000Z,"Sep 27, 2026",86,false,,,,,,2026-12-12T00:31:46.359Z,5e59f95d5e56c234
+interestOverTime,coffee,US,today 3-m,2026-09-28T00:00:00.000Z,"Sep 28, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,adc5894c37e791b3
+interestOverTime,coffee,US,today 3-m,2026-09-29T00:00:00.000Z,"Sep 29, 2026",97,false,,,,,,2026-12-12T00:31:46.359Z,58227bbc3e4883f9
+interestOverTime,coffee,US,today 3-m,2026-09-30T00:00:00.000Z,"Sep 30, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,4d248c2d475bf90a
+interestOverTime,coffee,US,today 3-m,2026-10-01T00:00:00.000Z,"Oct 1, 2026",72,false,,,,,,2026-12-12T00:31:46.359Z,e93a58737fc7599b
+interestOverTime,coffee,US,today 3-m,2026-10-02T00:00:00.000Z,"Oct 2, 2026",73,false,,,,,,2026-12-12T00:31:46.359Z,75e59c09b35d1dc2
+interestOverTime,coffee,US,today 3-m,2026-10-03T00:00:00.000Z,"Oct 3, 2026",88,false,,,,,,2026-12-12T00:31:46.359Z,b409a9ac17b626e2
+interestOverTime,coffee,US,today 3-m,2026-10-04T00:00:00.000Z,"Oct 4, 2026",87,false,,,,,,2026-12-12T00:31:46.359Z,b4711af83463c82d
+interestOverTime,coffee,US,today 3-m,2026-10-05T00:00:00.000Z,"Oct 5, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,1aa6c053e1b58155
+interestOverTime,coffee,US,today 3-m,2026-10-06T00:00:00.000Z,"Oct 6, 2026",73,false,,,,,,2026-12-12T00:31:46.359Z,b7d4f29c0a357df9
+interestOverTime,coffee,US,today 3-m,2026-10-07T00:00:00.000Z,"Oct 7, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,e6c3417a524b2f40
+interestOverTime,coffee,US,today 3-m,2026-10-08T00:00:00.000Z,"Oct 8, 2026",72,false,,,,,,2026-12-12T00:31:46.359Z,57e7d4606b7e8e0e
+interestOverTime,coffee,US,today 3-m,2026-10-09T00:00:00.000Z,"Oct 9, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,56a2e04ad28761d7
+interestOverTime,coffee,US,today 3-m,2026-10-10T00:00:00.000Z,"Oct 10, 2026",100,false,,,,,,2026-12-12T00:31:46.359Z,73dce268aa85f923
+interestOverTime,coffee,US,today 3-m,2026-10-11T00:00:00.000Z,"Oct 11, 2026",93,false,,,,,,2026-12-12T00:31:46.359Z,5e3dc2df938ab96c
+interestOverTime,coffee,US,today 3-m,2026-10-12T00:00:00.000Z,"Oct 12, 2026",76,false,,,,,,2026-12-12T00:31:46.359Z,a134029d8246a933
+interestOverTime,coffee,US,today 3-m,2026-10-13T00:00:00.000Z,"Oct 13, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,c84ddfb40e800f90
+interestOverTime,coffee,US,today 3-m,2026-10-14T00:00:00.000Z,"Oct 14, 2026",70,false,,,,,,2026-12-12T00:31:46.359Z,46db78aaa258185a
+interestOverTime,coffee,US,today 3-m,2026-10-15T00:00:00.000Z,"Oct 15, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,98db79c4b8d3e5ea
+interestOverTime,coffee,US,today 3-m,2026-10-16T00:00:00.000Z,"Oct 16, 2026",70,false,,,,,,2026-12-12T00:31:46.359Z,64020f8c8aca476c
+interestOverTime,coffee,US,today 3-m,2026-10-17T00:00:00.000Z,"Oct 17, 2026",88,false,,,,,,2026-12-12T00:31:46.359Z,5e1c952249e1f3ed
+interestOverTime,coffee,US,today 3-m,2026-10-18T00:00:00.000Z,"Oct 18, 2026",89,false,,,,,,2026-12-12T00:31:46.359Z,70d6849703201516
+interestOverTime,coffee,US,today 3-m,2026-10-19T00:00:00.000Z,"Oct 19, 2026",66,false,,,,,,2026-12-12T00:31:46.359Z,522cba810708acec
+interestOverTime,coffee,US,today 3-m,2026-10-20T00:00:00.000Z,"Oct 20, 2026",65,false,,,,,,2026-12-12T00:31:46.359Z,44583eee35810ca6
+interestOverTime,coffee,US,today 3-m,2026-10-21T00:00:00.000Z,"Oct 21, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,84ce91a06268f4d6
+interestOverTime,coffee,US,today 3-m,2026-10-22T00:00:00.000Z,"Oct 22, 2026",69,false,,,,,,2026-12-12T00:31:46.359Z,92b52ecc7f7d9631
+interestOverTime,coffee,US,today 3-m,2026-10-23T00:00:00.000Z,"Oct 23, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,c85fb7e8092d8644
+interestOverTime,coffee,US,today 3-m,2026-10-24T00:00:00.000Z,"Oct 24, 2026",87,false,,,,,,2026-12-12T00:31:46.359Z,d505feb8782dd337
+interestOverTime,coffee,US,today 3-m,2026-10-25T00:00:00.000Z,"Oct 25, 2026",91,false,,,,,,2026-12-12T00:31:46.359Z,5030c57be5f6f19a
+interestOverTime,coffee,US,today 3-m,2026-10-26T00:00:00.000Z,"Oct 26, 2026",64,false,,,,,,2026-12-12T00:31:46.359Z,2bebcf5197aadaca
+interestOverTime,coffee,US,today 3-m,2026-10-27T00:00:00.000Z,"Oct 27, 2026",65,false,,,,,,2026-12-12T00:31:46.359Z,ddb8366b15ea29a0
+interestOverTime,coffee,US,today 3-m,2026-10-28T00:00:00.000Z,"Oct 28, 2026",64,false,,,,,,2026-12-12T00:31:46.359Z,f3275a3e820b1a23
+interestOverTime,coffee,US,today 3-m,2026-10-29T00:00:00.000Z,"Oct 29, 2026",67,false,,,,,,2026-12-12T00:31:46.359Z,5c9e53c5b85f6505
+interestOverTime,coffee,US,today 3-m,2026-10-30T00:00:00.000Z,"Oct 30, 2026",65,false,,,,,,2026-12-12T00:31:46.359Z,499e6eec26407a4d
+interestOverTime,coffee,US,today 3-m,2026-10-31T00:00:00.000Z,"Oct 31, 2026",79,false,,,,,,2026-12-12T00:31:46.359Z,50b5f4ac6f323097
+interestOverTime,coffee,US,today 3-m,2026-11-01T00:00:00.000Z,"Nov 1, 2026",87,false,,,,,,2026-12-12T00:31:46.359Z,976097fdb9a8f609
+interestOverTime,coffee,US,today 3-m,2026-11-02T00:00:00.000Z,"Nov 2, 2026",70,false,,,,,,2026-12-12T00:31:46.359Z,f8c3350ad14851d2
+interestOverTime,coffee,US,today 3-m,2026-11-03T00:00:00.000Z,"Nov 3, 2026",61,false,,,,,,2026-12-12T00:31:46.359Z,6e727d4dbf69d31d
+interestOverTime,coffee,US,today 3-m,2026-11-04T00:00:00.000Z,"Nov 4, 2026",56,false,,,,,,2026-12-12T00:31:46.359Z,a6249e909da7a1bc
+interestOverTime,coffee,US,today 3-m,2026-11-05T00:00:00.000Z,"Nov 5, 2026",68,false,,,,,,2026-12-12T00:31:46.359Z,7c825aca1650591c
+interestOverTime,coffee,US,today 3-m,2026-11-06T00:00:00.000Z,"Nov 6, 2026",68,false,,,,,,2026-12-12T00:31:46.359Z,15ce5f46e662757b
+interestOverTime,coffee,US,today 3-m,2026-11-07T00:00:00.000Z,"Nov 7, 2026",89,false,,,,,,2026-12-12T00:31:46.359Z,7a93db9aeee68ec8
+interestOverTime,coffee,US,today 3-m,2026-11-08T00:00:00.000Z,"Nov 8, 2026",95,false,,,,,,2026-12-12T00:31:46.359Z,0752b11a90b5dc2a
+interestOverTime,coffee,US,today 3-m,2026-11-09T00:00:00.000Z,"Nov 9, 2026",70,false,,,,,,2026-12-12T00:31:46.359Z,509b5a63da3e898c
+interestOverTime,coffee,US,today 3-m,2026-11-10T00:00:00.000Z,"Nov 10, 2026",68,false,,,,,,2026-12-12T00:31:46.359Z,d267d397405fcf06
+interestOverTime,coffee,US,today 3-m,2026-11-11T00:00:00.000Z,"Nov 11, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,d230bb99d4820100
+interestOverTime,coffee,US,today 3-m,2026-11-12T00:00:00.000Z,"Nov 12, 2026",66,false,,,,,,2026-12-12T00:31:46.359Z,37f547f57d6db59e
+interestOverTime,coffee,US,today 3-m,2026-11-13T00:00:00.000Z,"Nov 13, 2026",69,false,,,,,,2026-12-12T00:31:46.359Z,878dddc8b6578247
+interestOverTime,coffee,US,today 3-m,2026-11-14T00:00:00.000Z,"Nov 14, 2026",92,false,,,,,,2026-12-12T00:31:46.359Z,d05ea58f1e870389
+interestOverTime,coffee,US,today 3-m,2026-11-15T00:00:00.000Z,"Nov 15, 2026",90,false,,,,,,2026-12-12T00:31:46.359Z,7a6464e36330759f
+interestOverTime,coffee,US,today 3-m,2026-11-16T00:00:00.000Z,"Nov 16, 2026",69,false,,,,,,2026-12-12T00:31:46.359Z,ca0f105510fdf486
+interestOverTime,coffee,US,today 3-m,2026-11-17T00:00:00.000Z,"Nov 17, 2026",68,false,,,,,,2026-12-12T00:31:46.359Z,51c2584df449aca4
+interestOverTime,coffee,US,today 3-m,2026-11-18T00:00:00.000Z,"Nov 18, 2026",70,false,,,,,,2026-12-12T00:31:46.359Z,42f7036860ffd447
+interestOverTime,coffee,US,today 3-m,2026-11-19T00:00:00.000Z,"Nov 19, 2026",69,false,,,,,,2026-12-12T00:31:46.359Z,d1d981adc52ea1ed
+interestOverTime,coffee,US,today 3-m,2026-11-20T00:00:00.000Z,"Nov 20, 2026",71,false,,,,,,2026-12-12T00:31:46.359Z,a3b2ab02e418f138
+interestOverTime,coffee,US,today 3-m,2026-11-21T00:00:00.000Z,"Nov 21, 2026",90,false,,,,,,2026-12-12T00:31:46.359Z,96edc3f9a37fdae4
+interestOverTime,coffee,US,today 3-m,2026-11-22T00:00:00.000Z,"Nov 22, 2026",86,false,,,,,,2026-12-12T00:31:46.359Z,c8166a43a28c452f
+interestOverTime,coffee,US,today 3-m,2026-11-23T00:00:00.000Z,"Nov 23, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,2a99734a7b36e0f0
+interestOverTime,coffee,US,today 3-m,2026-11-24T00:00:00.000Z,"Nov 24, 2026",76,false,,,,,,2026-12-12T00:31:46.359Z,f5cd1043329e45ee
+interestOverTime,coffee,US,today 3-m,2026-11-25T00:00:00.000Z,"Nov 25, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,1eacf6b9c7ad304c
+interestOverTime,coffee,US,today 3-m,2026-11-26T00:00:00.000Z,"Nov 26, 2026",90,false,,,,,,2026-12-12T00:31:46.359Z,c96627324ab5d970
+interestOverTime,coffee,US,today 3-m,2026-11-27T00:00:00.000Z,"Nov 27, 2026",91,false,,,,,,2026-12-12T00:31:46.359Z,1c2899ffc5c5defc
+interestOverTime,coffee,US,today 3-m,2026-11-28T00:00:00.000Z,"Nov 28, 2026",95,false,,,,,,2026-12-12T00:31:46.359Z,fff4bd178726fd83
+interestOverTime,coffee,US,today 3-m,2026-11-29T00:00:00.000Z,"Nov 29, 2026",83,false,,,,,,2026-12-12T00:31:46.359Z,2fea680e3ae675fd
+interestOverTime,coffee,US,today 3-m,2026-11-30T00:00:00.000Z,"Nov 30, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,c23f7019888ded0c
+interestOverTime,coffee,US,today 3-m,2026-12-01T00:00:00.000Z,"Dec 1, 2026",76,false,,,,,,2026-12-12T00:31:46.359Z,5ffd867473db6bd5
+interestOverTime,coffee,US,today 3-m,2026-12-02T00:00:00.000Z,"Dec 2, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,84c59c81fa475795
+interestOverTime,coffee,US,today 3-m,2026-12-03T00:00:00.000Z,"Dec 3, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,bf8bfd5c00c4a31a
+interestOverTime,coffee,US,today 3-m,2026-12-04T00:00:00.000Z,"Dec 4, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,8c7708fa0aedfad4
+interestOverTime,coffee,US,today 3-m,2026-12-05T00:00:00.000Z,"Dec 5, 2026",94,false,,,,,,2026-12-12T00:31:46.359Z,e69a1fcf5cac5eda
+interestOverTime,coffee,US,today 3-m,2026-12-06T00:00:00.000Z,"Dec 6, 2026",91,false,,,,,,2026-12-12T00:31:46.359Z,86d867df480e0184
+interestOverTime,coffee,US,today 3-m,2026-12-07T00:00:00.000Z,"Dec 7, 2026",75,false,,,,,,2026-12-12T00:31:46.359Z,2ac7fba5f5f932f4
+interestOverTime,coffee,US,today 3-m,2026-12-08T00:00:00.000Z,"Dec 8, 2026",78,false,,,,,,2026-12-12T00:31:46.359Z,0c41033cf2e26f25
+interestOverTime,coffee,US,today 3-m,2026-12-09T00:00:00.000Z,"Dec 9, 2026",77,false,,,,,,2026-12-12T00:31:46.359Z,44ed5293eacb5a83
+interestOverTime,coffee,US,today 3-m,2026-12-10T00:00:00.000Z,"Dec 10, 2026",73,false,,,,,,2026-12-12T00:31:46.359Z,e369cfd27fce6ff9
+interestOverTime,coffee,US,today 3-m,2026-12-11T00:00:00.000Z,"Dec 11, 2026",79,false,,,,,,2026-12-12T00:31:46.359Z,972af60ef1ba812f
+interestOverTime,coffee,US,today 3-m,2026-12-12T00:00:00.000Z,"Dec 12, 2026",64,true,,,,,,2026-12-12T00:31:46.359Z,0f9cce80ad928fb8
+relatedQueries,coffee,US,,,,100,,top,0,coffee near me,100,https://trends.google.com/trends/explore?q=coffee+near+me&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,0f0ffd6fbc473500
+relatedQueries,coffee,US,,,,88,,top,1,coffee shop,88,https://trends.google.com/trends/explore?q=coffee+shop&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,172b002ab25dde86
+relatedQueries,coffee,US,,,,85,,top,2,coffee maker,85,https://trends.google.com/trends/explore?q=coffee+maker&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,c3ba73b1d2727f48
+relatedQueries,coffee,US,,,,73,,top,3,coffee shops,73,https://trends.google.com/trends/explore?q=coffee+shops&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,3626d455a99988ab
+relatedQueries,coffee,US,,,,64,,top,4,coffee table,64,https://trends.google.com/trends/explore?q=coffee+table&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,8dd500db1ade030f
+relatedQueries,coffee,US,,,,54,,top,5,coffee cup,54,https://trends.google.com/trends/explore?q=coffee+cup&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,42328a9fdf47b3bd
+relatedQueries,coffee,US,,,,37,,top,6,starbucks coffee,37,https://trends.google.com/trends/explore?q=starbucks+coffee&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,ab86fe6c844074fc
+relatedQueries,coffee,US,,,,36,,top,7,coffee machine,36,https://trends.google.com/trends/explore?q=coffee+machine&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,8eea8ee24544ff66
+relatedQueries,coffee,US,,,,24,,top,8,coffee grinder,24,https://trends.google.com/trends/explore?q=coffee+grinder&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,53a79f6e8cac7363
+relatedQueries,coffee,US,,,,22,,top,9,coffee mug,22,https://trends.google.com/trends/explore?q=coffee+mug&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,cbe623eb7d9d35e3
+relatedQueries,coffee,US,,,,22,,top,10,coffee bean,22,https://trends.google.com/trends/explore?q=coffee+bean&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,27bc6a155d74d491
+relatedQueries,coffee,US,,,,21,,top,11,coffee shops near me,21,https://trends.google.com/trends/explore?q=coffee+shops+near+me&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,e35318a2c116bfe9
+relatedQueries,coffee,US,,,,20,,top,12,coffee creamer,20,https://trends.google.com/trends/explore?q=coffee+creamer&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,c253378948e6fb58
+relatedQueries,coffee,US,,,,19,,top,13,coffee pot,19,https://trends.google.com/trends/explore?q=coffee+pot&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,23f28f85a377a63f
+relatedQueries,coffee,US,,,,18,,top,14,coffee shops nearby,18,https://trends.google.com/trends/explore?q=coffee+shops+nearby&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,b1d86c147790677d
+relatedQueries,coffee,US,,,,18,,top,15,best coffee maker,18,https://trends.google.com/trends/explore?q=best+coffee+maker&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,2815c3db21cfd69b
+relatedQueries,coffee,US,,,,15,,top,16,coffee cake,15,https://trends.google.com/trends/explore?q=coffee+cake&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,b0749eed37198c68
+relatedQueries,coffee,US,,,,14,,top,17,instant coffee,14,https://trends.google.com/trends/explore?q=instant+coffee&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,d456b1df40b797d3
+relatedQueries,coffee,US,,,,12,,top,18,mushroom coffee,12,https://trends.google.com/trends/explore?q=mushroom+coffee&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,9ded7c025afbfcb0
+relatedQueries,coffee,US,,,,11,,top,19,coffee syrup,11,https://trends.google.com/trends/explore?q=coffee+syrup&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,3b0fe45edb2b48ce
+relatedQueries,coffee,US,,,,11,,top,20,coffee shop near me,11,https://trends.google.com/trends/explore?q=coffee+shop+near+me&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,35fdf0e0c59e2f53
+relatedQueries,coffee,US,,,,11,,top,21,ryze coffee,11,https://trends.google.com/trends/explore?q=ryze+coffee&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,957cee2566a98637
+relatedQueries,coffee,US,,,,10,,top,22,keurig coffee maker,10,https://trends.google.com/trends/explore?q=keurig+coffee+maker&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,7980992c7ac9db2d
+relatedQueries,coffee,US,,,,10,,top,23,best coffee grinder,10,https://trends.google.com/trends/explore?q=best+coffee+grinder&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,b70b29fcfd678a7e
+relatedQueries,coffee,US,,,,9,,top,24,coffee mugs,9,https://trends.google.com/trends/explore?q=coffee+mugs&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,0390a63b0fa2d5dd
+relatedQueries,coffee,US,,,,12350,,rising,0,student suspended for bringing coffee,Breakout,https://trends.google.com/trends/explore?q=student+suspended+for+bringing+coffee&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,730355551cdaedae
+relatedQueries,coffee,US,,,,7700,,rising,1,caraway coffee maker,Breakout,https://trends.google.com/trends/explore?q=caraway+coffee+maker&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,baa850d1f92b7a15
+relatedQueries,coffee,US,,,,4550,,rising,2,best pizza recipe,"+4,550%",https://trends.google.com/trends/explore?q=best+pizza+recipe&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,441d10e13ad4b1dd
+relatedQueries,coffee,US,,,,3550,,rising,3,types of coffee coffeedeets.com,"+3,550%",https://trends.google.com/trends/explore?q=types+of+coffee+coffeedeets.com&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,9e163239e1b0e6f3
+relatedQueries,coffee,US,,,,3050,,rising,4,university of copenhagen coffee study,"+3,050%",https://trends.google.com/trends/explore?q=university+of+copenhagen+coffee+study&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,103982e94311d3cf
+relatedQueries,coffee,US,,,,2850,,rising,5,best hiking boots,"+2,850%",https://trends.google.com/trends/explore?q=best+hiking+boots&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,98827c1779d95683
+relatedQueries,coffee,US,,,,2750,,rising,6,best travel backpack,"+2,750%",https://trends.google.com/trends/explore?q=best+travel+backpack&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,d78ce037a5ef8f4d
+relatedQueries,coffee,US,,,,1600,,rising,7,best budget phone,"+1,600%",https://trends.google.com/trends/explore?q=best+budget+phone&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,59afb88d22a2204c
+relatedQueries,coffee,US,,,,1000,,rising,8,best office chair,"+1,000%",https://trends.google.com/trends/explore?q=best+office+chair&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,8f04355754fb4a60
+relatedQueries,coffee,US,,,,650,,rising,9,national coffee day,+650%,https://trends.google.com/trends/explore?q=national+coffee+day&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,615d2ef9a4928689
+relatedQueries,coffee,US,,,,500,,rising,10,best running shoes,+500%,https://trends.google.com/trends/explore?q=best+running+shoes&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,46ebea26cb46261d
+relatedQueries,coffee,US,,,,350,,rising,11,best coffee grinder,+350%,https://trends.google.com/trends/explore?q=best+coffee+grinder&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,e5e28afa30cf609b
+relatedQueries,coffee,US,,,,200,,rising,12,national coffee day 2026,+200%,https://trends.google.com/trends/explore?q=national+coffee+day+2026&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,a644e03cc474f0c0
+relatedQueries,coffee,US,,,,200,,rising,13,best coffee maker,+200%,https://trends.google.com/trends/explore?q=best+coffee+maker&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,a5c613d3c1a5472e
+relatedQueries,coffee,US,,,,190,,rising,14,coffee deets .com,+190%,https://trends.google.com/trends/explore?q=coffee+deets+.com&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,d73f2b9f83f19c02
+relatedQueries,coffee,US,,,,180,,rising,15,coffee deets,+180%,https://trends.google.com/trends/explore?q=coffee+deets&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,1deec86d524f34f5
+relatedQueries,coffee,US,,,,150,,rising,16,plastic free coffee maker,+150%,https://trends.google.com/trends/explore?q=plastic+free+coffee+maker&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,98bd82bdf4904554
+relatedQueries,coffee,US,,,,120,,rising,17,owala coffee cup,+120%,https://trends.google.com/trends/explore?q=owala+coffee+cup&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,170ba84a90579460
+relatedQueries,coffee,US,,,,80,,rising,18,anomalous coffee machine,+80%,https://trends.google.com/trends/explore?q=anomalous+coffee+machine&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,cfc68a7db0726f03
+relatedQueries,coffee,US,,,,70,,rising,19,coffee gear coffeedeets.com,+70%,https://trends.google.com/trends/explore?q=coffee+gear+coffeedeets.com&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,79e39222ba7b68d5
+relatedQueries,coffee,US,,,,50,,rising,20,decaffeinated coffee,+50%,https://trends.google.com/trends/explore?q=decaffeinated+coffee&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,2db06e4351022123
+relatedQueries,coffee,US,,,,50,,rising,21,coffee mug,+50%,https://trends.google.com/trends/explore?q=coffee+mug&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,d643ef106ef566c7
+relatedQueries,coffee,US,,,,50,,rising,22,coffee mugs,+50%,https://trends.google.com/trends/explore?q=coffee+mugs&date=today+3-m&geo=US,2026-12-12T00:31:46.359Z,a2b18584f44e639d
+interestOverTime,pickleball,US,today 3-m,2026-09-12T00:00:00.000Z,"Sep 12, 2026",99,false,,,,,,2026-12-12T00:31:53.536Z,2e735d47a51fbb09
+interestOverTime,pickleball,US,today 3-m,2026-09-13T00:00:00.000Z,"Sep 13, 2026",92,false,,,,,,2026-12-12T00:31:53.536Z,b5819386d6c29237
+interestOverTime,pickleball,US,today 3-m,2026-09-14T00:00:00.000Z,"Sep 14, 2026",84,false,,,,,,2026-12-12T00:31:53.536Z,266b21b28f1325e3
+interestOverTime,pickleball,US,today 3-m,2026-09-15T00:00:00.000Z,"Sep 15, 2026",79,false,,,,,,2026-12-12T00:31:53.536Z,76c33655bd52ba64
+interestOverTime,pickleball,US,today 3-m,2026-09-16T00:00:00.000Z,"Sep 16, 2026",87,false,,,,,,2026-12-12T00:31:53.536Z,2d43e208b6fad7b2
+interestOverTime,pickleball,US,today 3-m,2026-09-17T00:00:00.000Z,"Sep 17, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,dc59770efc6b7552
+interestOverTime,pickleball,US,today 3-m,2026-09-18T00:00:00.000Z,"Sep 18, 2026",82,false,,,,,,2026-12-12T00:31:53.536Z,7dc5d33a8cd7392a
+interestOverTime,pickleball,US,today 3-m,2026-09-19T00:00:00.000Z,"Sep 19, 2026",94,false,,,,,,2026-12-12T00:31:53.536Z,74e422ba1831325a
+interestOverTime,pickleball,US,today 3-m,2026-09-20T00:00:00.000Z,"Sep 20, 2026",87,false,,,,,,2026-12-12T00:31:53.536Z,b513d97f0834d124
+interestOverTime,pickleball,US,today 3-m,2026-09-21T00:00:00.000Z,"Sep 21, 2026",81,false,,,,,,2026-12-12T00:31:53.536Z,369513482dc06692
+interestOverTime,pickleball,US,today 3-m,2026-09-22T00:00:00.000Z,"Sep 22, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,e8e8f5760f06a0ef
+interestOverTime,pickleball,US,today 3-m,2026-09-23T00:00:00.000Z,"Sep 23, 2026",80,false,,,,,,2026-12-12T00:31:53.536Z,8dae4fdf801175c8
+interestOverTime,pickleball,US,today 3-m,2026-09-24T00:00:00.000Z,"Sep 24, 2026",81,false,,,,,,2026-12-12T00:31:53.536Z,5bfffe0887b69aee
+interestOverTime,pickleball,US,today 3-m,2026-09-25T00:00:00.000Z,"Sep 25, 2026",82,false,,,,,,2026-12-12T00:31:53.536Z,3286df31d12d3195
+interestOverTime,pickleball,US,today 3-m,2026-09-26T00:00:00.000Z,"Sep 26, 2026",93,false,,,,,,2026-12-12T00:31:53.536Z,2525577eb7b25d4e
+interestOverTime,pickleball,US,today 3-m,2026-09-27T00:00:00.000Z,"Sep 27, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,cde33621bba4567a
+interestOverTime,pickleball,US,today 3-m,2026-09-28T00:00:00.000Z,"Sep 28, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,b4cd04988492c095
+interestOverTime,pickleball,US,today 3-m,2026-09-29T00:00:00.000Z,"Sep 29, 2026",80,false,,,,,,2026-12-12T00:31:53.536Z,a1b92dc20aa67aa8
+interestOverTime,pickleball,US,today 3-m,2026-09-30T00:00:00.000Z,"Sep 30, 2026",84,false,,,,,,2026-12-12T00:31:53.536Z,dc9a439bba9ec0be
+interestOverTime,pickleball,US,today 3-m,2026-10-01T00:00:00.000Z,"Oct 1, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,3bb4da4e41da9d71
+interestOverTime,pickleball,US,today 3-m,2026-10-02T00:00:00.000Z,"Oct 2, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,8052595b66a55bc9
+interestOverTime,pickleball,US,today 3-m,2026-10-03T00:00:00.000Z,"Oct 3, 2026",94,false,,,,,,2026-12-12T00:31:53.536Z,633f3c1412a2a67f
+interestOverTime,pickleball,US,today 3-m,2026-10-04T00:00:00.000Z,"Oct 4, 2026",90,false,,,,,,2026-12-12T00:31:53.536Z,76376da7bb9c5334
+interestOverTime,pickleball,US,today 3-m,2026-10-05T00:00:00.000Z,"Oct 5, 2026",82,false,,,,,,2026-12-12T00:31:53.536Z,8bb4154fb4ea3fda
+interestOverTime,pickleball,US,today 3-m,2026-10-06T00:00:00.000Z,"Oct 6, 2026",84,false,,,,,,2026-12-12T00:31:53.536Z,0582e1bcf26e1386
+interestOverTime,pickleball,US,today 3-m,2026-10-07T00:00:00.000Z,"Oct 7, 2026",90,false,,,,,,2026-12-12T00:31:53.536Z,f1709c8642f7fcc8
+interestOverTime,pickleball,US,today 3-m,2026-10-08T00:00:00.000Z,"Oct 8, 2026",89,false,,,,,,2026-12-12T00:31:53.536Z,74b7023f9846677b
+interestOverTime,pickleball,US,today 3-m,2026-10-09T00:00:00.000Z,"Oct 9, 2026",90,false,,,,,,2026-12-12T00:31:53.536Z,7707872f14545334
+interestOverTime,pickleball,US,today 3-m,2026-10-10T00:00:00.000Z,"Oct 10, 2026",97,false,,,,,,2026-12-12T00:31:53.536Z,55a03320267cd997
+interestOverTime,pickleball,US,today 3-m,2026-10-11T00:00:00.000Z,"Oct 11, 2026",89,false,,,,,,2026-12-12T00:31:53.536Z,1a27b9041e6e31eb
+interestOverTime,pickleball,US,today 3-m,2026-10-12T00:00:00.000Z,"Oct 12, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,e9bb031a88c6629d
+interestOverTime,pickleball,US,today 3-m,2026-10-13T00:00:00.000Z,"Oct 13, 2026",92,false,,,,,,2026-12-12T00:31:53.536Z,1115389ded8d653f
+interestOverTime,pickleball,US,today 3-m,2026-10-14T00:00:00.000Z,"Oct 14, 2026",85,false,,,,,,2026-12-12T00:31:53.536Z,0dd020c7c5060e2e
+interestOverTime,pickleball,US,today 3-m,2026-10-15T00:00:00.000Z,"Oct 15, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,6757537f8235dfa2
+interestOverTime,pickleball,US,today 3-m,2026-10-16T00:00:00.000Z,"Oct 16, 2026",84,false,,,,,,2026-12-12T00:31:53.536Z,adcc67daf02326e2
+interestOverTime,pickleball,US,today 3-m,2026-10-17T00:00:00.000Z,"Oct 17, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,e364a669ba24a8b4
+interestOverTime,pickleball,US,today 3-m,2026-10-18T00:00:00.000Z,"Oct 18, 2026",85,false,,,,,,2026-12-12T00:31:53.536Z,3e8fea773925879a
+interestOverTime,pickleball,US,today 3-m,2026-10-19T00:00:00.000Z,"Oct 19, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,e937fa9831edcec5
+interestOverTime,pickleball,US,today 3-m,2026-10-20T00:00:00.000Z,"Oct 20, 2026",73,false,,,,,,2026-12-12T00:31:53.536Z,fedf9ec6212791b9
+interestOverTime,pickleball,US,today 3-m,2026-10-21T00:00:00.000Z,"Oct 21, 2026",73,false,,,,,,2026-12-12T00:31:53.536Z,43cc71e949b9ef63
+interestOverTime,pickleball,US,today 3-m,2026-10-22T00:00:00.000Z,"Oct 22, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,f9c3da5f147be85c
+interestOverTime,pickleball,US,today 3-m,2026-10-23T00:00:00.000Z,"Oct 23, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,79e348ab8bd02764
+interestOverTime,pickleball,US,today 3-m,2026-10-24T00:00:00.000Z,"Oct 24, 2026",86,false,,,,,,2026-12-12T00:31:53.536Z,493afa1cf06db847
+interestOverTime,pickleball,US,today 3-m,2026-10-25T00:00:00.000Z,"Oct 25, 2026",76,false,,,,,,2026-12-12T00:31:53.536Z,cecdb9e09f28c76c
+interestOverTime,pickleball,US,today 3-m,2026-10-26T00:00:00.000Z,"Oct 26, 2026",76,false,,,,,,2026-12-12T00:31:53.536Z,25f1b31e7353726f
+interestOverTime,pickleball,US,today 3-m,2026-10-27T00:00:00.000Z,"Oct 27, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,5bb85503556e864a
+interestOverTime,pickleball,US,today 3-m,2026-10-28T00:00:00.000Z,"Oct 28, 2026",73,false,,,,,,2026-12-12T00:31:53.536Z,b655c1882e0c4829
+interestOverTime,pickleball,US,today 3-m,2026-10-29T00:00:00.000Z,"Oct 29, 2026",71,false,,,,,,2026-12-12T00:31:53.536Z,8160b398926d59ec
+interestOverTime,pickleball,US,today 3-m,2026-10-30T00:00:00.000Z,"Oct 30, 2026",75,false,,,,,,2026-12-12T00:31:53.536Z,98a76fc96f69878a
+interestOverTime,pickleball,US,today 3-m,2026-10-31T00:00:00.000Z,"Oct 31, 2026",79,false,,,,,,2026-12-12T00:31:53.536Z,8790e8f282632f8b
+interestOverTime,pickleball,US,today 3-m,2026-11-01T00:00:00.000Z,"Nov 1, 2026",81,false,,,,,,2026-12-12T00:31:53.536Z,ef945920cf3f805b
+interestOverTime,pickleball,US,today 3-m,2026-11-02T00:00:00.000Z,"Nov 2, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,947c66c304af1ebc
+interestOverTime,pickleball,US,today 3-m,2026-11-03T00:00:00.000Z,"Nov 3, 2026",71,false,,,,,,2026-12-12T00:31:53.536Z,49c7ddb0afaf8c09
+interestOverTime,pickleball,US,today 3-m,2026-11-04T00:00:00.000Z,"Nov 4, 2026",65,false,,,,,,2026-12-12T00:31:53.536Z,e78892d120907bfd
+interestOverTime,pickleball,US,today 3-m,2026-11-05T00:00:00.000Z,"Nov 5, 2026",78,false,,,,,,2026-12-12T00:31:53.536Z,f5d5e7362ac6659c
+interestOverTime,pickleball,US,today 3-m,2026-11-06T00:00:00.000Z,"Nov 6, 2026",80,false,,,,,,2026-12-12T00:31:53.536Z,6b32fa2886ea5292
+interestOverTime,pickleball,US,today 3-m,2026-11-07T00:00:00.000Z,"Nov 7, 2026",95,false,,,,,,2026-12-12T00:31:53.536Z,f2b71f3fb8615a45
+interestOverTime,pickleball,US,today 3-m,2026-11-08T00:00:00.000Z,"Nov 8, 2026",91,false,,,,,,2026-12-12T00:31:53.536Z,b8b6e71572767071
+interestOverTime,pickleball,US,today 3-m,2026-11-09T00:00:00.000Z,"Nov 9, 2026",80,false,,,,,,2026-12-12T00:31:53.536Z,c016c3f1f592dc9d
+interestOverTime,pickleball,US,today 3-m,2026-11-10T00:00:00.000Z,"Nov 10, 2026",75,false,,,,,,2026-12-12T00:31:53.536Z,8e3980f0f7b31c8b
+interestOverTime,pickleball,US,today 3-m,2026-11-11T00:00:00.000Z,"Nov 11, 2026",79,false,,,,,,2026-12-12T00:31:53.536Z,ac9a402fd31451c7
+interestOverTime,pickleball,US,today 3-m,2026-11-12T00:00:00.000Z,"Nov 12, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,ea252b840120735c
+interestOverTime,pickleball,US,today 3-m,2026-11-13T00:00:00.000Z,"Nov 13, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,d7d59e4466bd8abd
+interestOverTime,pickleball,US,today 3-m,2026-11-14T00:00:00.000Z,"Nov 14, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,9c392d623bc48399
+interestOverTime,pickleball,US,today 3-m,2026-11-15T00:00:00.000Z,"Nov 15, 2026",81,false,,,,,,2026-12-12T00:31:53.536Z,f53515422db90483
+interestOverTime,pickleball,US,today 3-m,2026-11-16T00:00:00.000Z,"Nov 16, 2026",73,false,,,,,,2026-12-12T00:31:53.536Z,d92d2fb08a7f7d0e
+interestOverTime,pickleball,US,today 3-m,2026-11-17T00:00:00.000Z,"Nov 17, 2026",75,false,,,,,,2026-12-12T00:31:53.536Z,50522049f1e6b7cd
+interestOverTime,pickleball,US,today 3-m,2026-11-18T00:00:00.000Z,"Nov 18, 2026",75,false,,,,,,2026-12-12T00:31:53.536Z,33fce6898c71b34a
+interestOverTime,pickleball,US,today 3-m,2026-11-19T00:00:00.000Z,"Nov 19, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,c98e49c092ca2218
+interestOverTime,pickleball,US,today 3-m,2026-11-20T00:00:00.000Z,"Nov 20, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,058df3a30bdf8308
+interestOverTime,pickleball,US,today 3-m,2026-11-21T00:00:00.000Z,"Nov 21, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,e2ef42bc53dddff5
+interestOverTime,pickleball,US,today 3-m,2026-11-22T00:00:00.000Z,"Nov 22, 2026",84,false,,,,,,2026-12-12T00:31:53.536Z,238aab3034e5b8ae
+interestOverTime,pickleball,US,today 3-m,2026-11-23T00:00:00.000Z,"Nov 23, 2026",79,false,,,,,,2026-12-12T00:31:53.536Z,23a220e63e146baf
+interestOverTime,pickleball,US,today 3-m,2026-11-24T00:00:00.000Z,"Nov 24, 2026",76,false,,,,,,2026-12-12T00:31:53.536Z,5789cf7e27ab9d6b
+interestOverTime,pickleball,US,today 3-m,2026-11-25T00:00:00.000Z,"Nov 25, 2026",82,false,,,,,,2026-12-12T00:31:53.536Z,a344fa9fa6ccfba7
+interestOverTime,pickleball,US,today 3-m,2026-11-26T00:00:00.000Z,"Nov 26, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,b43e1db74cde4ad5
+interestOverTime,pickleball,US,today 3-m,2026-11-27T00:00:00.000Z,"Nov 27, 2026",100,false,,,,,,2026-12-12T00:31:53.536Z,465c4906dd9e1646
+interestOverTime,pickleball,US,today 3-m,2026-11-28T00:00:00.000Z,"Nov 28, 2026",97,false,,,,,,2026-12-12T00:31:53.536Z,03bd7ddc37a6955a
+interestOverTime,pickleball,US,today 3-m,2026-11-29T00:00:00.000Z,"Nov 29, 2026",84,false,,,,,,2026-12-12T00:31:53.536Z,67c6a61320b3278b
+interestOverTime,pickleball,US,today 3-m,2026-11-30T00:00:00.000Z,"Nov 30, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,6e027430a2f3407b
+interestOverTime,pickleball,US,today 3-m,2026-12-01T00:00:00.000Z,"Dec 1, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,418bbd55eda886af
+interestOverTime,pickleball,US,today 3-m,2026-12-02T00:00:00.000Z,"Dec 2, 2026",70,false,,,,,,2026-12-12T00:31:53.536Z,f6133d24750442be
+interestOverTime,pickleball,US,today 3-m,2026-12-03T00:00:00.000Z,"Dec 3, 2026",69,false,,,,,,2026-12-12T00:31:53.536Z,a056c0e7a84b7def
+interestOverTime,pickleball,US,today 3-m,2026-12-04T00:00:00.000Z,"Dec 4, 2026",73,false,,,,,,2026-12-12T00:31:53.536Z,1d0cc6104e03c9c9
+interestOverTime,pickleball,US,today 3-m,2026-12-05T00:00:00.000Z,"Dec 5, 2026",83,false,,,,,,2026-12-12T00:31:53.536Z,e2090c4b3503aae9
+interestOverTime,pickleball,US,today 3-m,2026-12-06T00:00:00.000Z,"Dec 6, 2026",82,false,,,,,,2026-12-12T00:31:53.536Z,84367676e7638b77
+interestOverTime,pickleball,US,today 3-m,2026-12-07T00:00:00.000Z,"Dec 7, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,22af71be40a29d26
+interestOverTime,pickleball,US,today 3-m,2026-12-08T00:00:00.000Z,"Dec 8, 2026",76,false,,,,,,2026-12-12T00:31:53.536Z,14e1198ba6c03791
+interestOverTime,pickleball,US,today 3-m,2026-12-09T00:00:00.000Z,"Dec 9, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,119c61f9779f8dae
+interestOverTime,pickleball,US,today 3-m,2026-12-10T00:00:00.000Z,"Dec 10, 2026",74,false,,,,,,2026-12-12T00:31:53.536Z,cd2a58c44052bb11
+interestOverTime,pickleball,US,today 3-m,2026-12-11T00:00:00.000Z,"Dec 11, 2026",77,false,,,,,,2026-12-12T00:31:53.536Z,cb02d5ac6e2e78ba
+interestOverTime,pickleball,US,today 3-m,2026-12-12T00:00:00.000Z,"Dec 12, 2026",77,true,,,,,,2026-12-12T00:31:53.536Z,60894f9e40004aa0
+relatedQueries,pickleball,US,,,,100,,top,0,pickleball paddle,100,https://trends.google.com/trends/explore?q=pickleball+paddle&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,98882240a8edb9f2
+relatedQueries,pickleball,US,,,,74,,top,1,pickleball courts,74,https://trends.google.com/trends/explore?q=pickleball+courts&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,243a06b359fff56c
+relatedQueries,pickleball,US,,,,49,,top,2,pickleball court,49,https://trends.google.com/trends/explore?q=pickleball+court&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,2d76964a904444a6
+relatedQueries,pickleball,US,,,,47,,top,3,pickleball near me,47,https://trends.google.com/trends/explore?q=pickleball+near+me&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,d97eb33b4cab7ce5
+relatedQueries,pickleball,US,,,,44,,top,4,pickleball paddles,44,https://trends.google.com/trends/explore?q=pickleball+paddles&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,5dbaec6c30e8b222
+relatedQueries,pickleball,US,,,,38,,top,5,pickleball shoes,38,https://trends.google.com/trends/explore?q=pickleball+shoes&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,341fb16682051ae4
+relatedQueries,pickleball,US,,,,33,,top,6,what is pickleball,33,https://trends.google.com/trends/explore?q=what+is+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,656c47d231b7f34d
+relatedQueries,pickleball,US,,,,30,,top,7,indoor pickleball,30,https://trends.google.com/trends/explore?q=indoor+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,aa5737ad3cc2ed69
+relatedQueries,pickleball,US,,,,28,,top,8,pickleball ball,28,https://trends.google.com/trends/explore?q=pickleball+ball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,4c0490b02b23b06c
+relatedQueries,pickleball,US,,,,20,,top,9,pickle,20,https://trends.google.com/trends/explore?q=pickle&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,29d634bbeca1bfe9
+relatedQueries,pickleball,US,,,,16,,top,10,pickleball courts near me,16,https://trends.google.com/trends/explore?q=pickleball+courts+near+me&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,d85456aa6271e62c
+relatedQueries,pickleball,US,,,,15,,top,11,joola pickleball,15,https://trends.google.com/trends/explore?q=joola+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,faa7e53e8f407904
+relatedQueries,pickleball,US,,,,15,,top,12,joola,15,https://trends.google.com/trends/explore?q=joola&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,3a597016cfb03c89
+relatedQueries,pickleball,US,,,,13,,top,13,pickleball rules,13,https://trends.google.com/trends/explore?q=pickleball+rules&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,08617b9f4f1174fd
+relatedQueries,pickleball,US,,,,12,,top,14,selkirk,12,https://trends.google.com/trends/explore?q=selkirk&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,ba2165238e51c3da
+relatedQueries,pickleball,US,,,,12,,top,15,selkirk pickleball,12,https://trends.google.com/trends/explore?q=selkirk+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,a1c3fecff5bf330d
+relatedQueries,pickleball,US,,,,12,,top,16,pickleball set,12,https://trends.google.com/trends/explore?q=pickleball+set&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,7f48cbce7eed2bf3
+relatedQueries,pickleball,US,,,,11,,top,17,pickleball bag,11,https://trends.google.com/trends/explore?q=pickleball+bag&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,dcdffd7190b5734a
+relatedQueries,pickleball,US,,,,11,,top,18,pickleball net,11,https://trends.google.com/trends/explore?q=pickleball+net&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,352d0e7105ae2719
+relatedQueries,pickleball,US,,,,10,,top,19,best pickleball paddle,10,https://trends.google.com/trends/explore?q=best+pickleball+paddle&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,c8cc744af3b6f834
+relatedQueries,pickleball,US,,,,9,,top,20,pickleball tournaments,9,https://trends.google.com/trends/explore?q=pickleball+tournaments&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,0599e7d8c65412a1
+relatedQueries,pickleball,US,,,,9,,top,21,joola pickleball paddle,9,https://trends.google.com/trends/explore?q=joola+pickleball+paddle&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,313670425236cad5
+relatedQueries,pickleball,US,,,,9,,top,22,friday pickleball,9,https://trends.google.com/trends/explore?q=friday+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,8d6886f63cb971b2
+relatedQueries,pickleball,US,,,,9,,top,23,pickle ball,9,https://trends.google.com/trends/explore?q=pickle+ball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,dbafae5c80be3b04
+relatedQueries,pickleball,US,,,,9,,top,24,best pickleball paddles,9,https://trends.google.com/trends/explore?q=best+pickleball+paddles&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,80083bfc3b7d75fa
+relatedQueries,pickleball,US,,,,6100,,rising,0,maria ford pickleball,Breakout,https://trends.google.com/trends/explore?q=maria+ford+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,5d3d0dc3f8fcbaa5
+relatedQueries,pickleball,US,,,,2900,,rising,1,pickaro pickleball,"+2,900%",https://trends.google.com/trends/explore?q=pickaro+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,caff8f3709b31d3b
+relatedQueries,pickleball,US,,,,550,,rising,2,a pickleball christmas,+550%,https://trends.google.com/trends/explore?q=a+pickleball+christmas&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,e8b21dfe58db0935
+relatedQueries,pickleball,US,,,,400,,rising,3,pickleball christmas,+400%,https://trends.google.com/trends/explore?q=pickleball+christmas&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,9334d9382eb5010b
+relatedQueries,pickleball,US,,,,400,,rising,4,northpark pickleball,+400%,https://trends.google.com/trends/explore?q=northpark+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,042d7383cd8284b3
+relatedQueries,pickleball,US,,,,200,,rising,5,cpl pickleball,+200%,https://trends.google.com/trends/explore?q=cpl+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,bbd2e6d3234d5ded
+relatedQueries,pickleball,US,,,,120,,rising,6,pickleball gifts,+120%,https://trends.google.com/trends/explore?q=pickleball+gifts&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,ba8329f135628d2c
+relatedQueries,pickleball,US,,,,90,,rising,7,ppa pickleball,+90%,https://trends.google.com/trends/explore?q=ppa+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,3fa7d9b1319b0cdd
+relatedQueries,pickleball,US,,,,80,,rising,8,pilla pickleball glasses,+80%,https://trends.google.com/trends/explore?q=pilla+pickleball+glasses&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,d30c2252f83ac2cb
+relatedQueries,pickleball,US,,,,70,,rising,9,honcho pickleball,+70%,https://trends.google.com/trends/explore?q=honcho+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,3b5ead66afd9f4a9
+relatedQueries,pickleball,US,,,,70,,rising,10,rpm pickleball paddle,+70%,https://trends.google.com/trends/explore?q=rpm+pickleball+paddle&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,7595d925dc97c070
+relatedQueries,pickleball,US,,,,60,,rising,11,rpm pickleball,+60%,https://trends.google.com/trends/explore?q=rpm+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,f6deea15a4b728b4
+relatedQueries,pickleball,US,,,,60,,rising,12,pickleball den,+60%,https://trends.google.com/trends/explore?q=pickleball+den&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,46d55d96c0fcd36d
+relatedQueries,pickleball,US,,,,60,,rising,13,11six24 pickleball,+60%,https://trends.google.com/trends/explore?q=11six24+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,7412e2384f8119d1
+relatedQueries,pickleball,US,,,,50,,rising,14,friday pickleball paddles,+50%,https://trends.google.com/trends/explore?q=friday+pickleball+paddles&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,aae5cf29f83fd5a0
+relatedQueries,pickleball,US,,,,50,,rising,15,friday pickleball,+50%,https://trends.google.com/trends/explore?q=friday+pickleball&date=today+3-m&geo=US,2026-12-12T00:31:53.536Z,b3a3ab564dec0950
