@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {{FRESH_META}}
-<title>Tallyrake : Google Trends data as flat CSV and JSON rows</title>
-<meta name="description" content="Google Trends data as flat CSV/JSON rows: interest over time, by region, related queries. Run it on Apify.">
+<title>Tallyrake : YouTube keyword suggestions and Google Trends data as CSV and JSON rows</title>
+<meta name="description" content="YouTube keyword suggestions and Google Trends data as flat CSV/JSON rows. Run them on Apify.">
 <style>
   :root {
     --bg: #ffffff;
@@ -96,11 +96,17 @@
 <body>
 <main>
   <h1>Tallyrake</h1>
+  <h2>YouTube Keyword Suggestions</h2>
+  <p class="problem">YouTube search suggestions for your seed keywords, expanded a to z, by question words and by prepositions.</p>
+  <p class="offer">The actor writes flat CSV or JSON rows, one for each unique suggestion per seed. Rates and billing terms are on the <a href="https://apify.com/tallyrake/youtube-autocomplete-scraper/pricing">Pricing tab of the Apify listing</a>.</p>
+  <a class="cta" href="https://apify.com/tallyrake/youtube-autocomplete-scraper">YouTube suggestions on Apify Store</a>
+
+  <h2>Google Trends</h2>
   <p class="problem">Google Trends has no public API, and its related queries can come back empty.</p>
   <p class="offer">The actor writes flat CSV or JSON rows. The outputs are interest over time, interest by region, and related queries. An empty related-query list stays empty. Rates and billing terms are on the <a href="https://apify.com/tallyrake/google-trends-scraper/pricing">Pricing tab of the Apify listing</a>.</p>
-  <a class="cta" href="https://apify.com/tallyrake/google-trends-scraper">Open on Apify Store</a>
+  <a class="cta" href="https://apify.com/tallyrake/google-trends-scraper">Google Trends on Apify Store</a>
 
-  <h2>Listing numbers</h2>
+  <h2>Google Trends listing numbers</h2>
   <ul class="proof">
     <li>Users in the last 30 days: {{USERS_30D}} ({{USERS_TOTAL}} all-time).</li>
     <li>Runs in the last 30 days: {{RUNS_30D}} ({{FAIL_30D}}).</li>
